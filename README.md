@@ -236,3 +236,8 @@ A sequência editorial acrescenta a quarta e a quinta peças de Caderno das Trav
 ## Validação técnica — 29 de novembro de 2026
 
 A primeira execução de publicação do ciclo `46259701140` validou os snapshots e vínculos de 67 obras, 19 capítulos, 30 registros cronológicos e 37 sem posição cronológica, mas parou antes do build porque dois testes ainda esperavam os números anteriores (35 obras sem posição e duas peças em `A primeira saída`). As expectativas foram atualizadas no frontend GitHub, commit `586815c4c909cad1a9c5dea2f5c9a3c2393f1df2`. Build, testes finais e deploy do novo commit só serão considerados confirmados após uma nova execução do workflow.
+
+
+### Resultado da nova execução — 29 de novembro de 2026
+
+A execução seguinte, `46262599377`, no commit `8b4dd87b22b08c71f783b6265d657900a133ed53`, concluiu com sucesso: 64 testes em 8 arquivos, build Vite/Nitro, pré-renderização de 105 páginas (incluindo as duas rotas de `A primeira saída`), upload do artefato de 2.010.743 bytes e deploy React para GitHub Pages. A publicação dinâmica/Jekyll `46262599433` também concluiu com sucesso e foi aguardada pelo workflow React. O deploy técnico está confirmado, mas a origem exclusiva GitHub Actions permanece pendente e a inspeção visual pública de produção e preview não foi concluída.
