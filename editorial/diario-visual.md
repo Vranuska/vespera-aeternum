@@ -570,3 +570,12 @@ A inspeção da ficha de Otaru revelou que o renderizador `AtlasReferenceLink` r
 ## Fontes históricas da ficha de Otaru — 28 de novembro de 2026
 
 A ficha existente da zona portuária recebeu duas referências externas em `historical_sources`: a linha do tempo oficial da Cidade de Otaru (início das obras do canal em 1914; primeira fase concluída em 1923) e a Agência de Turismo do Japão (Otaru como porto comercial do início do século XX, com transferência de cargas por barcaças). Fontes: https://www.city.otaru.lg.jp/docs/2020120700886/ e https://www.mlit.go.jp/tagengo-db/en/R5-00045.html. Elas sustentam o contexto geral, não a existência do escritório ficcional, o cais exato, a identidade dos trabalhadores ou a posição precisa do marcador.
+
+
+## Registro de 29 de novembro de 2026 — O voo que deixei em branco
+
+O ciclo acrescenta duas peças à sequência A primeira saída. *O voo que deixei em branco* é narrado pela filha da menina do sapato vermelho e acompanha o retorno adulto ao Jardim das Coisas Esquecidas pela lembrança do caderno comprado na Feira de São Joaquim. *Folha do caderno azul* descreve o desenho feito na página seguinte à representação da feira: duas figuras sobre o jardim e a frase “A mãe não caiu. Eu também não. Não desenhei o caminho.” A filha permanece sem nome, idade ou biografia estabelecidos; o retorno adulto não recebe ano, dia ou mês.
+
+A sequência editorial fica: *A feira não perguntou meu nome* → *Nota da banca de papelaria* → *O voo que deixei em branco* → *Folha do caderno azul*. Nenhuma das duas novas obras entra na cronologia do universo: são registros do retorno adulto, cuja data permanece desconhecida. O Volume I conserva os 19 capítulos aprovados. A página acrescenta uma consequência material ao caderno de 1996, mas não fornece a rota entre o jardim e a feira nem explica por que a mãe chorou.
+
+A ficha existente do Jardim das Coisas Esquecidas foi aprofundada em atlas.json; não se criou lugar, portal, criatura, coordenada ou mapa novo. O marcador entre:jardim continua simbólico. O Bestiário não foi alterado porque não há criatura a registrar. Nenhum CSS, imagem, ornamento, cabeçalho, monograma, pergaminho ou composição de página foi modificado.
