@@ -231,3 +231,8 @@ A sequência editorial acrescenta a quarta e a quinta peças de Caderno das Trav
 - [O voo que deixei em branco](arquivo/fragmentos/o-voo-que-deixei-em-branco.md) acompanha a filha da menina do sapato vermelho no retorno adulto ao Jardim das Coisas Esquecidas, sem fixar a data do universo nem o trajeto.
 - [Folha do caderno azul](arquivo/fragmentos/folha-do-caderno-azul.md) preserva o desenho feito na página seguinte à memória da Feira de São Joaquim. A folha registra a perspectiva da filha; não é mapa, prova independente do voo ou identificação nominal.
 - As duas peças ocupam as posições editoriais 3 e 4 de A primeira saída. Permanecem sem posição cronológica e fora dos 19 capítulos aprovados do Volume I. A ficha existente do Jardim foi aprofundada sem alterar o marcador simbólico.
+
+
+## Validação técnica — 29 de novembro de 2026
+
+A primeira execução de publicação do ciclo `46259701140` validou os snapshots e vínculos de 67 obras, 19 capítulos, 30 registros cronológicos e 37 sem posição cronológica, mas parou antes do build porque dois testes ainda esperavam os números anteriores (35 obras sem posição e duas peças em `A primeira saída`). As expectativas foram atualizadas no frontend GitHub, commit `586815c4c909cad1a9c5dea2f5c9a3c2393f1df2`. Build, testes finais e deploy do novo commit só serão considerados confirmados após uma nova execução do workflow.
