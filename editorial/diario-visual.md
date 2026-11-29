@@ -592,3 +592,20 @@ A correção foi integrada à branch `main` de `Vranuska/vespera-aeternum-blog` 
 A API do projeto `67d4aa78-e2dc-46a4-bf90-f7e8039f51c3` ainda informa última edição em 18/11/2026 e SHA interno `82cacb5c3e0f3b93d7b0caa8c455d7b506b6fa3a`. A leitura dos arquivos do workspace mostra 31 entradas no fallback, lista de ordem de leitura vazia e uma versão do Atlas sem a ficha do Jardim das Coisas Esquecidas. Em contraste, a branch GitHub `main` do frontend está em `3967f021c976a1a14c6feace55c3e649cc7bbd2a`, e seus snapshots refletem o arquivo canônico.
 
 A versão atual de `src/routes/index.tsx` no GitHub conserva o layout aprovado: índice lateral com monograma, manuscrito/pergaminho como conteúdo principal, gravura em moldura antiga como elemento secundário, outros manuscritos e Constelação depois da leitura. A cópia lida no workspace Lovable ainda tem a página inicial antiga com hero fotográfico de tela inteira e cartões; portanto, não se deve tratar o preview como sincronizado nem sobrescrever a versão GitHub aprovada com o workspace antigo. A API informa `ready` e publicação marcada como pública, mas não forneceu URL de produção independente. A abertura de preview e GitHub Pages não retornou uma página legível neste ambiente; inspeção visual pública permanece pendente.
+
+
+## Resultado final do workflow — ciclo de 29 de novembro de 2026
+
+A nova execução `46262599377`, no commit canônico `8b4dd87b22b08c71f783b6265d657900a133ed53`, concluiu com sucesso após a correção das expectativas de teste no frontend (`586815c4c909cad1a9c5dea2f5c9a3c2393f1df2`).
+
+- Snapshot e vínculos: 67 obras; 19 capítulos aprovados; 30 registros cronológicos; 37 sem posição cronológica; 13 lugares no Atlas e 2 dossiês no Bestiário.
+- Testes: 64 de 64 aprovados, em 8 arquivos.
+- Build: concluído.
+- Pré-renderização: 105 páginas, incluindo `/diarios/2026-11-29-o-voo-que-deixei-em-branco` e `/diarios/2026-11-29-folha-do-caderno-azul`.
+- Artefato Pages: enviado com sucesso (2.010.743 bytes).
+- Pages dinâmico/Jekyll: execução `46262599433` concluída com sucesso; o workflow React aguardou esse processo.
+- Deploy React: `Deploy to GitHub Pages` concluiu com sucesso; o workflow `46262599377` reportou `success`.
+
+A publicação do artefato React em GitHub Pages está confirmada. A origem exclusiva GitHub Actions ainda não está comprovada: o evento dinâmico/Jekyll continua ocorrendo a cada push, e o workflow conserva a etapa de espera. A inspeção HTTP/visual pública da produção e do preview não foi concluída neste ambiente.
+
+O Lovable continua sem sincronização verificável: o projeto informa SHA interno `82cacb5c` e última edição em 18/11/2026; os fallbacks lidos continuam com 31 obras, ordem de leitura vazia e Atlas anterior ao Jardim. Uma tentativa de solicitar ao agente Lovable uma sincronização em modo de planejamento foi recusada porque o workspace está sem créditos. Nenhum arquivo ou layout Lovable foi alterado.
