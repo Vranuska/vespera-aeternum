@@ -224,3 +224,10 @@ A sequência editorial acrescenta a quarta e a quinta peças de Caderno das Trav
 **Navegação do Atlas React (28/11/2026):** as referências `conto:` e `documento:` da ficha de Otaru agora abrem as entradas correspondentes no leitor. A correção preserva a distinção entre narrativa e documento e não altera o Atlas canônico, a posição cartográfica ou a composição Reforged.
 
 **Fontes históricas do Atlas:** a ficha de Otaru agora aponta para a linha do tempo oficial da Cidade de Otaru, que registra o início das obras do canal em 1914 e a conclusão da primeira fase em 1923, e para a Agência de Turismo do Japão, que documenta o papel comercial do porto e o transbordo por barcaças. Essas fontes contextualizam a cidade; não identificam o cais, o escritório nem os personagens ficcionais.
+
+
+## A primeira saída — atualização de 29 de novembro de 2026
+
+- [O voo que deixei em branco](arquivo/fragmentos/o-voo-que-deixei-em-branco.md) acompanha a filha da menina do sapato vermelho no retorno adulto ao Jardim das Coisas Esquecidas, sem fixar a data do universo nem o trajeto.
+- [Folha do caderno azul](arquivo/fragmentos/folha-do-caderno-azul.md) preserva o desenho feito na página seguinte à memória da Feira de São Joaquim. A folha registra a perspectiva da filha; não é mapa, prova independente do voo ou identificação nominal.
+- As duas peças ocupam as posições editoriais 3 e 4 de A primeira saída. Permanecem sem posição cronológica e fora dos 19 capítulos aprovados do Volume I. A ficha existente do Jardim foi aprofundada sem alterar o marcador simbólico.
