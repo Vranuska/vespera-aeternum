@@ -77,3 +77,11 @@ Não transformar uma lacuna em fato. Não estabelecer fronteiras, hierarquias, l
 - A folha de Hideo conserva um modelo escrito por sua mulher, uma única marca de orientação feita por Nao e uma tentativa final escrita por ele. O nome da menina não é reproduzido; sua idade, escolaridade e eventual contato com a folha não são conhecidos.
 - **Limites cartográficos:** a ficha da zona portuária e seu marcador aproximado permanecem os mesmos. Não se acrescentam cais, armazém, escritório, coordenadas ou rota.
 - **Continuidade:** a experiência temporária não encerra a suspensão anterior de Nao nem informa o resultado da prova de escrituração.
+
+
+## Jardim das Coisas Esquecidas — atualização de 29 de novembro de 2026
+
+- [O voo que deixei em branco](../fragmentos/o-voo-que-deixei-em-branco.md) apresenta a perspectiva da filha no retorno adulto da menina do sapato vermelho ao jardim; a data do universo não foi estabelecida.
+- [Folha do caderno azul](../fragmentos/folha-do-caderno-azul.md) descreve o desenho na página seguinte à memória de 1996: duas figuras sobre o jardim e a frase “Não desenhei o caminho”. A folha é documento ficcional e não prova, por si só, o voo nem a rota.
+- **Limites cartográficos:** não se acrescentam coordenadas, caminho, entrada, portal permanente, mecanismo de voo ou geografia interna. O marcador entre:jardim permanece na posição simbólica. A filha não recebe nome, idade ou natureza não estabelecidos.
+- **Continuidade:** a mãe chorou durante o voo, mas o motivo continua desconhecido. A folha registra a lembrança da filha; não resolve essa pergunta.
