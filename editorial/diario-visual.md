@@ -579,3 +579,16 @@ O ciclo acrescenta duas peças à sequência A primeira saída. *O voo que deixe
 A sequência editorial fica: *A feira não perguntou meu nome* → *Nota da banca de papelaria* → *O voo que deixei em branco* → *Folha do caderno azul*. Nenhuma das duas novas obras entra na cronologia do universo: são registros do retorno adulto, cuja data permanece desconhecida. O Volume I conserva os 19 capítulos aprovados. A página acrescenta uma consequência material ao caderno de 1996, mas não fornece a rota entre o jardim e a feira nem explica por que a mãe chorou.
 
 A ficha existente do Jardim das Coisas Esquecidas foi aprofundada em atlas.json; não se criou lugar, portal, criatura, coordenada ou mapa novo. O marcador entre:jardim continua simbólico. O Bestiário não foi alterado porque não há criatura a registrar. Nenhum CSS, imagem, ornamento, cabeçalho, monograma, pergaminho ou composição de página foi modificado.
+
+
+## Validação técnica — ciclo de 29 de novembro de 2026
+
+A execução do workflow `46259701140`, no commit canônico `592b5f33077447033b437bae24212f8380abe65f`, confirmou a sincronização dos snapshots (67 obras, 19 capítulos, 30 registros cronológicos e 37 sem posição cronológica; 13 lugares no Atlas e 2 dossiês no Bestiário), mas parou na etapa de testes antes do build e do deploy. Dois testes de `src/test/editorial.test.ts` ainda esperavam 35 registros sem posição e apenas duas peças na sequência `A primeira saída`. O índice canônico já contém 37 registros sem posição e quatro peças nessa sequência; os testes estavam desatualizados, não o arquivo.
+
+A correção foi integrada à branch `main` de `Vranuska/vespera-aeternum-blog` no commit `586815c4c909cad1a9c5dea2f5c9a3c2393f1df2`. A leitura de retorno confirmou o novo blob `5dee419c1902576bfc4f6a85e06ae0f58dd91806`, com a expectativa 37 e os quatro IDs editoriais em sequência. Esta anotação não declara os testes aprovados nem o deploy concluído: isso depende de uma nova execução do workflow canônico.
+
+### Sincronização do workspace Lovable
+
+A API do projeto `67d4aa78-e2dc-46a4-bf90-f7e8039f51c3` ainda informa última edição em 18/11/2026 e SHA interno `82cacb5c3e0f3b93d7b0caa8c455d7b506b6fa3a`. A leitura dos arquivos do workspace mostra 31 entradas no fallback, lista de ordem de leitura vazia e uma versão do Atlas sem a ficha do Jardim das Coisas Esquecidas. Em contraste, a branch GitHub `main` do frontend está em `3967f021c976a1a14c6feace55c3e649cc7bbd2a`, e seus snapshots refletem o arquivo canônico.
+
+A versão atual de `src/routes/index.tsx` no GitHub conserva o layout aprovado: índice lateral com monograma, manuscrito/pergaminho como conteúdo principal, gravura em moldura antiga como elemento secundário, outros manuscritos e Constelação depois da leitura. A cópia lida no workspace Lovable ainda tem a página inicial antiga com hero fotográfico de tela inteira e cartões; portanto, não se deve tratar o preview como sincronizado nem sobrescrever a versão GitHub aprovada com o workspace antigo. A API informa `ready` e publicação marcada como pública, mas não forneceu URL de produção independente. A abertura de preview e GitHub Pages não retornou uma página legível neste ambiente; inspeção visual pública permanece pendente.
