@@ -1078,7 +1078,7 @@
     "react_portal": {
       "route": "src/routes/index.tsx",
       "source": "editorial/indice-romance-mosaico.json → src/lib/editorial.ts → src/components/vespera/Constellation.tsx",
-      "status": "Em 29/11/2026, o portal mantém a composição Reforged aprovada. O arquivo reúne 28 registros cronológicos, 37 obras sem posição cronológica e 19 capítulos aprovados. A sequência lateral A primeira saída passa a quatro peças: a lembrança da feira, a nota da banca, o relato da filha e a folha do caderno azul.",
+      "status": "Em 29/11/2026, o portal mantém a composição Reforged aprovada. O arquivo reúne 30 registros cronológicos, 37 obras sem posição cronológica e 19 capítulos aprovados. A sequência lateral A primeira saída passa a quatro peças: a lembrança da feira, a nota da banca, o relato da filha e a folha do caderno azul.",
       "features": [
         "hero Reforged preservado",
         "anéis lentos e frase central",
@@ -1102,7 +1102,7 @@
         "O retorno adulto da menina do sapato vermelho é narrado pela filha; a folha do caderno azul registra duas figuras e deixa o trajeto sem representação. A data, a identidade nominal da filha e o motivo do choro continuam em aberto."
       ],
       "reading_order_chapters": 19,
-      "chronology_items": 28,
+      "chronology_items": 30,
       "unplaced_items": 37
     },
     "react_atlas": {
@@ -1156,7 +1156,7 @@
       "latest_cartographic_status": "Lugar histórico documentado; o episódio de 1998 é ficcional, a oficina e a sala não têm endereço identificado e o marcador não representa latitude, longitude, distância ou rota."
     },
     "reading_order_chapters": 19,
-    "chronology_items": 28,
+    "chronology_items": 30,
     "unplaced_items": 37
   }
 }
