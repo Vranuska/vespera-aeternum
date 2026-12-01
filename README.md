@@ -241,3 +241,10 @@ A primeira execução de publicação do ciclo `46259701140` validou os snapshot
 ### Resultado da nova execução — 29 de novembro de 2026
 
 A execução seguinte, `46262599377`, no commit `8b4dd87b22b08c71f783b6265d657900a133ed53`, concluiu com sucesso: 64 testes em 8 arquivos, build Vite/Nitro, pré-renderização de 105 páginas (incluindo as duas rotas de `A primeira saída`), upload do artefato de 2.010.743 bytes e deploy React para GitHub Pages. A publicação dinâmica/Jekyll `46262599433` também concluiu com sucesso e foi aguardada pelo workflow React. O deploy técnico está confirmado, mas a origem exclusiva GitHub Actions permanece pendente e a inspeção visual pública de produção e preview não foi concluída.
+
+
+## A altura das camisas — continuação da aldeia de padre Tomás (1º de dezembro de 2026)
+
+- [A altura das camisas](arquivo/padre-tomas/a-altura-das-camisas.md) acompanha a mãe de Mateus durante o retorno de Ithariel à aldeia. O menino usa parte dos pregos recebidos para construir um varal na casa, em vez de voltar à torre.
+- [Apontamento do caderno da lavadeira](arquivo/padre-tomas/apontamento-do-caderno-da-lavadeira.md) registra o serviço doméstico pelo ponto de vista da mãe e discrimina o que a anotação permite ou não concluir.
+- A ficha existente da aldeia foi aprofundada: o total da enchente é corrigido de seis para sete conforme a correção dentro do manuscrito; a mãe permanece sem nome e a casa sem endereço. As duas novas peças ficam fora da cronologia precisa e não alteram o Volume I.

@@ -609,3 +609,10 @@ A nova execução `46262599377`, no commit canônico `8b4dd87b22b08c71f783b6265d
 A publicação do artefato React em GitHub Pages está confirmada. A origem exclusiva GitHub Actions ainda não está comprovada: o evento dinâmico/Jekyll continua ocorrendo a cada push, e o workflow conserva a etapa de espera. A inspeção HTTP/visual pública da produção e do preview não foi concluída neste ambiente.
 
 O Lovable continua sem sincronização verificável: o projeto informa SHA interno `82cacb5c` e última edição em 18/11/2026; os fallbacks lidos continuam com 31 obras, ordem de leitura vazia e Atlas anterior ao Jardim. Uma tentativa de solicitar ao agente Lovable uma sincronização em modo de planejamento foi recusada porque o workspace está sem créditos. Nenhum arquivo ou layout Lovable foi alterado.
+
+
+## Ciclo editorial — 1º de dezembro de 2026 · A altura das camisas
+
+A sequência da aldeia de padre Tomás foi retomada pela perspectiva da mãe de Mateus. A narrativa registra o uso doméstico dos pregos que Ithariel trouxera meses depois da enchente; o documento complementar é um apontamento em seu caderno de serviços. O Atlas aprofundou a ficha já existente, corrigiu a contagem de seis para sete famílias conforme a correção dentro do manuscrito e acrescentou a mãe como habitante sem nome preservado. A casa não recebeu endereço nem marcador próprio. As duas obras permanecem fora da cronologia por falta de data interna precisa.
+
+Nenhum asset, ornamento, fonte, componente, CSS, cabeçalho ou composição foi alterado. A página inicial Reforged e os 19 capítulos aprovados do Volume I permanecem intocados.
