@@ -210,6 +210,22 @@
       "after": "2026-10-28-o-lugar-onde-a-agua-ferve"
     },
     {
+      "entry_id": "2026-12-03-a-palavra-que-nao-era-promessa",
+      "title": "A palavra que não era promessa",
+      "time": "1899-01-09",
+      "label": "9 de janeiro de 1899 · Cecília Lobo inicia uma lição particular em Braga; a frase trazida por Marta não identifica quem promete voltar",
+      "precision": "day",
+      "after": "2026-11-03-a-balanca-de-dois-pratos"
+    },
+    {
+      "entry_id": "2026-12-03-folha-de-leitura-de-cecilia",
+      "title": "Folha de leitura de Cecília Lobo",
+      "time": "1899-01-09",
+      "label": "9 de janeiro de 1899 · anotação da primeira lição e da cópia de duas palavras",
+      "precision": "day",
+      "after": "2026-12-03-a-palavra-que-nao-era-promessa"
+    },
+    {
       "entry_id": "2026-11-10-a-mare-nao-assina-recibos",
       "title": "A maré não assina recibos",
       "time": "1921-11",
@@ -392,22 +408,6 @@
       "label": "1998 · caderno de oficina registra a regulagem solicitada por Hawa, a supervisão de Salim e a assinatura de Amina",
       "precision": "year",
       "after": "2026-11-25-a-sala-dos-onze-minutos"
-    },
-    {
-      "entry_id": "2026-12-03-a-palavra-que-nao-era-promessa",
-      "title": "A palavra que não era promessa",
-      "time": "1899-01-09",
-      "label": "9 de janeiro de 1899 · Cecília Lobo inicia uma lição particular em Braga; a frase trazida por Marta não identifica quem promete voltar",
-      "precision": "day",
-      "after": "2026-11-03-a-balanca-de-dois-pratos"
-    },
-    {
-      "entry_id": "2026-12-03-folha-de-leitura-de-cecilia",
-      "title": "Folha de leitura de Cecília Lobo",
-      "time": "1899-01-09",
-      "label": "9 de janeiro de 1899 · anotação da primeira lição e da cópia de duas palavras",
-      "precision": "day",
-      "after": "2026-12-03-a-palavra-que-nao-era-promessa"
     }
   ],
   "unplaced_archive": [
@@ -1194,7 +1194,7 @@
       ],
       "reading_order_chapters": 19,
       "chronology_items": 32,
-      "unplaced_items": 39
+      "unplaced_items": 41
     },
     "react_atlas": {
       "route": "src/routes/atlas.tsx",
@@ -1249,6 +1249,6 @@
     },
     "reading_order_chapters": 19,
     "chronology_items": 32,
-    "unplaced_items": 39
+    "unplaced_items": 41
   }
 }
