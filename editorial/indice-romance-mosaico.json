@@ -412,18 +412,6 @@
   ],
   "unplaced_archive": [
     {
-      "entry_id": "2026-12-03-a-palavra-que-nao-era-promessa",
-      "title": "A palavra que não era promessa",
-      "publication_label": "3 de dezembro de 2026 · Braga, 9 de janeiro de 1899",
-      "universe_chronology": "9 de janeiro de 1899; fora dos 19 capítulos do Volume I"
-    },
-    {
-      "entry_id": "2026-12-03-folha-de-leitura-de-cecilia",
-      "title": "Folha de leitura de Cecília Lobo",
-      "publication_label": "3 de dezembro de 2026 · documento ficcional de 9 de janeiro de 1899",
-      "universe_chronology": "9 de janeiro de 1899; documento posterior à narrativa"
-    },
-    {
       "entry_id": "2026-10-15-a-colher-que-me-venceu",
       "title": "A colher que me venceu",
       "publication_label": "15 de outubro de 2026",
@@ -1194,7 +1182,7 @@
       ],
       "reading_order_chapters": 19,
       "chronology_items": 32,
-      "unplaced_items": 41
+      "unplaced_items": 39
     },
     "react_atlas": {
       "route": "src/routes/atlas.tsx",
@@ -1249,6 +1237,6 @@
     },
     "reading_order_chapters": 19,
     "chronology_items": 32,
-    "unplaced_items": 41
+    "unplaced_items": 39
   }
 }
