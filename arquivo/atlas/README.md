@@ -85,3 +85,10 @@ Não transformar uma lacuna em fato. Não estabelecer fronteiras, hierarquias, l
 - [Folha do caderno azul](../fragmentos/folha-do-caderno-azul.md) descreve o desenho na página seguinte à memória de 1996: duas figuras sobre o jardim e a frase “Não desenhei o caminho”. A folha é documento ficcional e não prova, por si só, o voo nem a rota.
 - **Limites cartográficos:** não se acrescentam coordenadas, caminho, entrada, portal permanente, mecanismo de voo ou geografia interna. O marcador entre:jardim permanece na posição simbólica. A filha não recebe nome, idade ou natureza não estabelecidos.
 - **Continuidade:** a mãe chorou durante o voo, mas o motivo continua desconhecido. A folha registra a lembrança da filha; não resolve essa pergunta.
+
+
+## Braga — atualização de 9 de janeiro de 1899
+
+- **Braga · residência de Cecília Lobo** — ficha canônica `braga-quarto-sem-endereco`. O registro identifica a cidade portuguesa e uma residência ficcional sem endereço; não recebe coordenadas, edifício ou rota.
+- [A palavra que não era promessa](../braga/a-palavra-que-nao-era-promessa.md) e [Folha de leitura de Cecília Lobo](../braga/folha-de-leitura-de-cecilia.md) acompanham Cecília depois de sua partida do Porto. A segunda peça registra a primeira lição de Marta, sem identificar quem escreveu «Amanhã volto» nem afirmar que a pessoa regressou.
+- **Contexto histórico:** a Câmara Municipal de Braga registra a origem romana da cidade como Bracara Augusta, fundada em 16 a.C., e seu patrimônio de diferentes períodos. Essa fonte documenta a cidade, não a residência ou os acontecimentos ficcionais. [Câmara Municipal de Braga — História e Património](https://www.cm-braga.pt/pt/0101/conhecer/historia-e-patrimonio/apresentacao).
