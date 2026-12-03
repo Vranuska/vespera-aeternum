@@ -248,3 +248,12 @@ A execução seguinte, `46262599377`, no commit `8b4dd87b22b08c71f783b6265d65790
 - [A altura das camisas](arquivo/padre-tomas/a-altura-das-camisas.md) acompanha a mãe de Mateus durante o retorno de Ithariel à aldeia. O menino usa parte dos pregos recebidos para construir um varal na casa, em vez de voltar à torre.
 - [Apontamento do caderno da lavadeira](arquivo/padre-tomas/apontamento-do-caderno-da-lavadeira.md) registra o serviço doméstico pelo ponto de vista da mãe e discrimina o que a anotação permite ou não concluir.
 - A ficha existente da aldeia foi aprofundada: o total da enchente é corrigido de seis para sete conforme a correção dentro do manuscrito; a mãe permanece sem nome e a casa sem endereço. As duas novas peças ficam fora da cronologia precisa e não alteram o Volume I.
+
+
+## Ciclo editorial — 3 de dezembro de 2026: A palavra que não era promessa
+
+- [A palavra que não era promessa](arquivo/braga/a-palavra-que-nao-era-promessa.md) — Cecília Lobo chega a Braga depois de vender parte de seus livros no Porto e recebe Marta para uma primeira lição de leitura, em 9 de janeiro de 1899.
+- [Folha de leitura de Cecília Lobo](arquivo/braga/folha-de-leitura-de-cecilia.md) — anotação ficcional da primeira aula; registra as palavras «Amanhã volto» e distingue a leitura da promessa de um regresso efetivo.
+- **Atlas:** Braga, ficha em escala de cidade. A residência da irmã de Cecília não tem rua, número, coordenadas ou edifício identificados. O contexto histórico da cidade foi conferido na fonte municipal; a aula e as personagens são ficcionais.
+
+As duas peças ficam fora dos 19 capítulos do Volume I. A cronologia situa a aula em 9 de janeiro de 1899, depois da venda do exemplar de *Só* a Eulália Vale, em 22 de dezembro de 1898. A ordem editorial apresenta a narrativa antes do documento. A frase trazida por Marta não recebe autor, destinatário ou cumprimento presumidos.
