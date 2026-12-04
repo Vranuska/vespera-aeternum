@@ -403,7 +403,8 @@
         "No início do século XX, Otaru era um importante porto comercial do norte do Japão. Parte das mercadorias era transferida entre navios ancorados na baía e os armazéns da margem por meio de barcaças.",
         "Em 1921, as obras de aterro que deram origem ao canal ainda estavam em andamento. O projeto iniciado em 1914 foi concluído em 1923 e criou uma via de água de aproximadamente quarenta metros de largura, oferecendo espaço adicional de atracação às barcaças.",
         "Em 23 de janeiro de 1922, Nao Sakamoto inicia uma experiência de duas semanas como copista num pequeno escritório de carga próximo à zona portuária, sem endereço ou nome empresarial identificados. Hideo, colega do cais, pratica numa folha nova a escrita do nome da filha, usando um modelo escrito pela mulher e uma única marca de orientação feita por Nao.",
-        "A folha de treino é deixada temporariamente com Nao. O documento não identifica a menina nem comprova que ela tenha visto o papel; a experiência de trabalho de Nao não resolve sua suspensão anterior ou o resultado de sua prova."
+        "A folha de treino é deixada temporariamente com Nao. O documento não identifica a menina nem comprova que ela tenha visto o papel; a experiência de trabalho de Nao não resolve sua suspensão anterior ou o resultado de sua prova.",
+        "Em 24 de janeiro de 1922, Hideo busca a folha de treino que Nao guardara temporariamente. No escritório, Nao registra uma divergência de peso sem rubrica no livro de conferência e deixa a correção pendente; o episódio não identifica a carga nem o responsável pela alteração."
       ],
       "laws": [
         "Nenhuma lei sobrenatural, passagem entre domínios ou ocorrência extraordinária é estabelecida para este lugar.",
@@ -427,12 +428,22 @@
         {
           "label": "Folha de treino de Hideo",
           "route": "documento:2026-11-28-folha-de-treino-de-hideo"
+        },
+        {
+          "label": "O peso da margem vermelha",
+          "route": "conto:2026-12-04-o-peso-da-margem-vermelha"
+        },
+        {
+          "label": "Nota de guarda da folha de Hideo",
+          "route": "documento:2026-12-04-nota-de-guarda-da-folha-de-hideo"
         }
       ],
       "source_entry_ids": [
         "2026-11-10-a-mare-nao-assina-recibos",
         "2026-11-28-a-letra-de-hideo",
-        "2026-11-28-folha-de-treino-de-hideo"
+        "2026-11-28-folha-de-treino-de-hideo",
+        "2026-12-04-o-peso-da-margem-vermelha",
+        "2026-12-04-nota-de-guarda-da-folha-de-hideo"
       ],
       "historical_sources": [
         {
