@@ -92,3 +92,10 @@ Não transformar uma lacuna em fato. Não estabelecer fronteiras, hierarquias, l
 - **Braga · residência de Cecília Lobo** — ficha canônica `braga-quarto-sem-endereco`. O registro identifica a cidade portuguesa e uma residência ficcional sem endereço; não recebe coordenadas, edifício ou rota.
 - [A palavra que não era promessa](../braga/a-palavra-que-nao-era-promessa.md) e [Folha de leitura de Cecília Lobo](../braga/folha-de-leitura-de-cecilia.md) acompanham Cecília depois de sua partida do Porto. A segunda peça registra a primeira lição de Marta, sem identificar quem escreveu «Amanhã volto» nem afirmar que a pessoa regressou.
 - **Contexto histórico:** a Câmara Municipal de Braga registra a origem romana da cidade como Bracara Augusta, fundada em 16 a.C., e seu patrimônio de diferentes períodos. Essa fonte documenta a cidade, não a residência ou os acontecimentos ficcionais. [Câmara Municipal de Braga — História e Património](https://www.cm-braga.pt/pt/0101/conhecer/historia-e-patrimonio/apresentacao).
+
+
+## Zona portuária de Otaru — atualização de 24 de janeiro de 1922
+
+- [O peso da margem vermelha](../fragmentos/o-peso-da-margem-vermelha.md) acompanha a devolução da folha de Hideo e uma divergência de peso sem rubrica no livro de conferência do escritório onde Nao trabalha temporariamente.
+- [Nota de guarda da folha de Hideo](../fragmentos/nota-de-guarda-da-folha-de-hideo.md) registra a devolução do papel a Hideo. Não é documento civil nem prova de que a filha tenha visto ou reconhecido o nome.
+- **Limites:** a carga, a empresa, o edifício, a rua e o responsável pela correção não são identificados. A experiência de Nao continua temporária; a suspensão anterior e o resultado da prova permanecem sem resolução. O marcador aproximado de Otaru não muda.
