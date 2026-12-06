@@ -257,3 +257,7 @@ A execução seguinte, `46262599377`, no commit `8b4dd87b22b08c71f783b6265d65790
 - **Atlas:** Braga, ficha em escala de cidade. A residência da irmã de Cecília não tem rua, número, coordenadas ou edifício identificados. O contexto histórico da cidade foi conferido na fonte municipal; a aula e as personagens são ficcionais.
 
 As duas peças ficam fora dos 19 capítulos do Volume I. A cronologia situa a aula em 9 de janeiro de 1899, depois da venda do exemplar de *Só* a Eulália Vale, em 22 de dezembro de 1898. A ordem editorial apresenta a narrativa antes do documento. A frase trazida por Marta não recebe autor, destinatário ou cumprimento presumidos.
+
+
+- **[A chave que voltou antes da manhã](arquivo/intervalos-de-lamu/a-chave-que-voltou-antes-da-manha.md)** — Amina registra a confiança temporária de Hawa em Zahra e a devolução da chave da sala de leitura.
+- **[Registro temporário de custódia da chave](arquivo/intervalos-de-lamu/registro-temporario-de-custodia-da-chave.md)** — folha ficcional que comprova a saída e a devolução, sem inventar horários ou motivo da ausência.
