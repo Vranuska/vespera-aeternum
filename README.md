@@ -261,3 +261,6 @@ As duas peças ficam fora dos 19 capítulos do Volume I. A cronologia situa a au
 
 - **[A chave que voltou antes da manhã](arquivo/intervalos-de-lamu/a-chave-que-voltou-antes-da-manha.md)** — Amina registra a confiança temporária de Hawa em Zahra e a devolução da chave da sala de leitura.
 - **[Registro temporário de custódia da chave](arquivo/intervalos-de-lamu/registro-temporario-de-custodia-da-chave.md)** — folha ficcional que comprova a saída e a devolução, sem inventar horários ou motivo da ausência.
+
+
+**Estado do arquivo em 6 de dezembro de 2026:** 77 obras indexadas, 36 registros com posição cronológica e 41 sem data interna suficiente para ordenação. O Volume I mantém seus 19 capítulos aprovados; os arcos laterais permanecem separados da ordem dos capítulos.
