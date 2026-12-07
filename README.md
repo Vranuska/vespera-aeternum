@@ -264,3 +264,7 @@ As duas peças ficam fora dos 19 capítulos do Volume I. A cronologia situa a au
 
 
 **Estado do arquivo em 6 de dezembro de 2026:** 77 obras indexadas, 36 registros com posição cronológica e 41 sem data interna suficiente para ordenação. O Volume I mantém seus 19 capítulos aprovados; os arcos laterais permanecem separados da ordem dos capítulos.
+
+
+- **[A mesa para quem chegou](arquivo/pasaje-de-la-calandria/a-mesa-para-quem-chegou.md)** — Elena comparece ao almoço com Nélida e Ofelia em Barracas, em 5 de outubro de 1997; uma fotografia antiga muda de mãos.
+- **[Verso da fotografia do turno](arquivo/pasaje-de-la-calandria/verso-da-fotografia-do-turno.md)** — transcrição da inscrição na fotografia entregue a Elena; data e fotógrafo permanecem desconhecidos.
