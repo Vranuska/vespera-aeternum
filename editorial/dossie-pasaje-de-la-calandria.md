@@ -135,3 +135,34 @@ O contestador, a fita e a gravação são elementos domésticos. Não são artef
 ### Contexto histórico verificado, sem extrapolação
 
 Uma reportagem contemporânea da agência IPS, publicada em abril de 1997, descreveu a oferta de serviços de contestador automático que armazenavam mensagens e a presença de telefones públicos nas ruas argentinas. Isso sustenta a plausibilidade do contexto telefônico da narrativa, mas não comprova o modelo do aparelho ficcional nem sua distribuição específica em Barracas: [IPS — Argentina: el gran salto de las telecomunicaciones (abril de 1997)](https://ipsnoticias.net/1997/04/argentina-el-gran-salto-de-las-telecomunicaciones/).
+
+
+---
+
+## Continuidade lateral — Elena, Nélida e Ofelia, 5 de outubro de 1997
+
+### Fontes canônicas
+
+- [A mesa para quem chegou](../arquivo/pasaje-de-la-calandria/a-mesa-para-quem-chegou.md) — almoço de Elena com Nélida e Ofelia em Barracas.
+- [Verso da fotografia do turno](../arquivo/pasaje-de-la-calandria/verso-da-fotografia-do-turno.md) — descrição e transcrição da inscrição no verso.
+
+### Fatos acrescentados
+
+- Elena comparece ao almoço para o qual Nélida a convidou na mensagem de 4 de outubro.
+- Ofelia, uma das antigas colegas contatadas, comparece; a presença das outras duas não é confirmada.
+- Ofelia entrega a Elena uma fotografia pequena, de bordas brancas, mostrando três mulheres diante de painéis telefônicos.
+- O verso contém a inscrição «Turno da tarde. Elena, Nélida, Ofelia.»
+- Elena guarda a fotografia entre seus documentos pessoais.
+
+### O que permanece em aberto
+
+- Data, fotógrafo e local exato da fotografia.
+- Autoria e momento da inscrição no verso.
+- Identidade e razão da ausência das outras duas colegas contatadas.
+- Sobrenome, residência e trajetória posterior de Ofelia.
+- Custódia da fotografia depois do registro inicial por Elena.
+
+### Limites de interpretação
+
+A fotografia amplia a vida social e profissional de Elena, mas não documenta o Pasaje, a chave, a estrela da planta de 1948 ou a porta do fundo. O café não recebe nome nem endereço. O encontro não é uma nova visita de Micaela e não altera o testemunho cartográfico de setembro.
+
