@@ -616,3 +616,28 @@ O Lovable continua sem sincronização verificável: o projeto informa SHA inter
 A sequência da aldeia de padre Tomás foi retomada pela perspectiva da mãe de Mateus. A narrativa registra o uso doméstico dos pregos que Ithariel trouxera meses depois da enchente; o documento complementar é um apontamento em seu caderno de serviços. O Atlas aprofundou a ficha já existente, corrigiu a contagem de seis para sete famílias conforme a correção dentro do manuscrito e acrescentou a mãe como habitante sem nome preservado. A casa não recebeu endereço nem marcador próprio. As duas obras permanecem fora da cronologia por falta de data interna precisa.
 
 Nenhum asset, ornamento, fonte, componente, CSS, cabeçalho ou composição foi alterado. A página inicial Reforged e os 19 capítulos aprovados do Volume I permanecem intocados.
+
+
+## Registro de 7 de dezembro de 2026 — divergência Lovable/GitHub
+
+### Conteúdo e snapshots
+
+O repositório canônico contém 79 obras. O frontend GitHub recebeu cópias byte a byte de `entries.json`, `editorial/indice-romance-mosaico.json` e `atlas.json` em seus três fallbacks. Os blobs correspondem exatamente aos arquivos canônicos. O teste de fallback foi atualizado para 79 obras e verifica as duas novas entradas de Barracas.
+
+### Lovable — inspeção separada
+
+O projeto `67d4aa78-e2dc-46a4-bf90-f7e8039f51c3` está `ready` e a API informa `is_published: true`. A inspeção do agente Lovable identificou que o projeto não está sincronizado automaticamente com a branch GitHub examinada: a base de código e os dados divergem substancialmente. O projeto Lovable conserva 33 obras, enquanto o frontend GitHub tem 79; o índice editorial e o Atlas atuais dependem de módulos que não existem naquela versão. Uma sincronização integral substituiria componentes, leitor, estilos e a página inicial; por isso não foi executada sem uma decisão visual explícita. A composição Reforged não foi alterada.
+
+O agente executou `bunx vitest run --maxWorkers=2`: 8 testes aprovados em 2 arquivos. Executou também `bun run build`: build de produção concluído. Esses resultados pertencem à versão Lovable ainda divergente, não validam o frontend GitHub com 79 obras. O agente não publicou alterações. O SHA de atividade informado após a verificação foi `192c2570b758228b5fac96c8cb41701379b7fdab`; a última edição com código antes dela era `a35ebb598a48892f97262caf048d1ae3e681a187`.
+
+### GitHub frontend e publicação
+
+O frontend GitHub foi atualizado até `6ea9bbe7fe4d9ad39ebf7bb49bb76029cd99ec88`. A consulta de workflows para esse commit não retornou execuções e a consulta de status não retornou verificações. Portanto, build, testes e deploy dessa revisão GitHub não estão confirmados. A tentativa de abrir por inspeção web o GitHub Pages, o preview Lovable e a URL de produção Lovable não retornou páginas legíveis; a inspeção visual pública permanece pendente.
+
+- **Preview Lovable:** https://id-preview--67d4aa78-e2dc-46a4-bf90-f7e8039f51c3.lovable.app
+- **Produção Lovable informada pelo agente:** https://vespera-aeternum-blog.lovable.app
+- **GitHub Pages:** https://vranuska.github.io/vespera-aeternum/
+
+### Regra de continuidade técnica
+
+Não importar apenas JSON para uma aplicação cuja camada de leitura não reconhece os respectivos esquemas. Não espelhar a branch inteira se isso substituir a composição visual aprovada sem revisão. A próxima integração deve comparar os dois projetos por componentes e migrar os dados e renderizadores necessários de forma incremental, preservando a hierarquia Reforged. Não chamar `is_published` de inspeção visual, nem build local de deploy.
