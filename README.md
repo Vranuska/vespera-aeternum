@@ -268,3 +268,12 @@ As duas peças ficam fora dos 19 capítulos do Volume I. A cronologia situa a au
 
 - **[A mesa para quem chegou](arquivo/pasaje-de-la-calandria/a-mesa-para-quem-chegou.md)** — Elena comparece ao almoço com Nélida e Ofelia em Barracas, em 5 de outubro de 1997; uma fotografia antiga muda de mãos.
 - **[Verso da fotografia do turno](arquivo/pasaje-de-la-calandria/verso-da-fotografia-do-turno.md)** — transcrição da inscrição na fotografia entregue a Elena; data e fotógrafo permanecem desconhecidos.
+
+
+## Vozes de Barracas — atualização de 8 de dezembro de 2026
+
+- [O envelope que não tocou a fotografia](arquivo/pasaje-de-la-calandria/o-envelope-que-nao-tocou-a-fotografia.md) acompanha Elena e Nélida no dia seguinte ao almoço. Elena decide adiar a reprodução e guardar a imagem sem escrever nela.
+- [Envelope de guarda da fotografia do turno](arquivo/pasaje-de-la-calandria/envelope-de-guarda-da-fotografia.md) registra a inscrição externa e os limites do invólucro doméstico; não atesta restauração nem conservação técnica.
+- A ficha existente do Pasaje de la Calandria foi aprofundada sem novo marcador. A fotografia permanece sem data, fotógrafo e local exato; a chamada sem mensagem não foi identificada.
+
+**Estado do arquivo em 8 de dezembro de 2026:** 81 obras, 40 registros cronológicos, 41 sem posição cronológica e 19 capítulos aprovados no Volume I. Vozes de Barracas possui seis posições editoriais laterais, separadas da cronologia.
