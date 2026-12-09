@@ -277,3 +277,8 @@ As duas peças ficam fora dos 19 capítulos do Volume I. A cronologia situa a au
 - A ficha existente do Pasaje de la Calandria foi aprofundada sem novo marcador. A fotografia permanece sem data, fotógrafo e local exato; a chamada sem mensagem não foi identificada.
 
 **Estado do arquivo em 8 de dezembro de 2026:** 81 obras, 40 registros cronológicos, 41 sem posição cronológica e 19 capítulos aprovados no Volume I. Vozes de Barracas possui seis posições editoriais laterais, separadas da cronologia.
+
+
+## Caderno das Travessias — ciclo de 9 de dezembro de 2026
+
+*A rubrica de recebimento* e *Talão de ressalva — comunicação recebida, conferência não encerrada* avançam a experiência temporária de Nao em Otaru, em 26 de janeiro de 1922. A assinatura confirma apenas o recebimento da cópia; a conferência do peso permanece sem rubrica. Hideo mostra uma saudação escrita por sua própria mão, ainda não entregue e sem transcrição do nome da filha. As duas peças ocupam as posições 7 e 8 da sequência editorial do Caderno das Travessias. O Atlas aprofunda a ficha existente da zona portuária de Otaru; não foram criados cais, endereço, marcador ou coordenadas.
