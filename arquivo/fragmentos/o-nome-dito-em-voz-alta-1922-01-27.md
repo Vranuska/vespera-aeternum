@@ -2,7 +2,7 @@
 
 *Otaru, Hokkaido, Japão · 27 de janeiro de 1922 · terceira pessoa limitada — Nao Sakamoto*
 
-Hideo chegou depois de a primeira soma estar fechada. Não trazia pano, folha dobrada nem o boné apertado entre as mãos. Trazia apenas o frio preso à gola e uma expressão que Nao não soube classificar.
+Hideo chegou depois de a primeira soma estar fechada. Não trazia o pano nem a folha da saudação. Tinha no bolso um retalho dobrado e o frio preso à gola; a expressão, Nao não soube classificar.
 
 — Li — disse ele.
 
@@ -26,7 +26,7 @@ Nao não perguntou quem eram as duas. Conhecia a mulher de Hideo apenas pelas re
 
 — Ouviu.
 
-Hideo tirou do bolso um pedaço de papel dobrado, mas não o abriu. A dobra parecia recente, feita para caber junto ao corpo e não para esconder coisa alguma.
+Hideo tirou do bolso o retalho dobrado. Não era a saudação, mas uma anotação curta, feita depois da leitura. A dobra parecia recente, feita para caber junto ao corpo e não para esconder coisa alguma.
 
 — Quando terminei, ela pediu outra vez.
 
@@ -42,7 +42,7 @@ Nao esperou.
 
 — Ela perguntou por que eu tinha deixado o espaço.
 
-O papel permaneceu fechado entre os dedos dele.
+O retalho permaneceu fechado entre os dedos dele.
 
 — E o que respondeu?
 
@@ -62,7 +62,7 @@ Nao não moveu a mão.
 
 — Sabia. Não é a mesma coisa que escrever.
 
-A frase não parecia uma reclamação. Hideo abriu o papel apenas o bastante para verificar a dobra, depois tornou a fechá-lo.
+A frase não parecia uma reclamação. Hideo abriu o retalho apenas o bastante para conferir o que anotara, depois tornou a fechá-lo.
 
 — Eu disse o nome. Ela ouviu. Não vou repeti-lo aqui.
 
@@ -96,7 +96,13 @@ Nao voltou ao lápis. Não havia resposta adequada que não diminuísse o que el
 
 — Não trouxe.
 
-Ele guardou o papel no bolso. Antes de sair, perguntou se a papelaria da rua principal ainda vendia folhas avulsas. Nao disse que não sabia; o endereço que dera na semana anterior era uma lembrança, não uma garantia. Hideo agradeceu mesmo assim.
+Ele guardou a saudação no bolso. Antes de sair, perguntou se a papelaria da rua principal ainda vendia folhas avulsas. Nao disse que não sabia; o endereço que dera na semana anterior era uma lembrança, não uma garantia. Hideo agradeceu mesmo assim.
+
+Já perto da porta, voltou e deixou o retalho sobre a mesa.
+
+— Escrevi isto para não esquecer o que aconteceu. Pode guardar. Só não copie o nome. Não está aqui.
+
+Nao não abriu a anotação. Puxou-a para perto do tinteiro, longe da guia de carga.
 
 O encarregado apareceu quando a porta se fechava.
 
@@ -122,7 +128,6 @@ Ao meio-dia, ela abriu o livro na página em que a ressalva fora anexada. A assi
 
 No fim do expediente, encontrou um pequeno retalho de papel junto ao tinteiro. Não era de Hideo; o papel dele tinha uma dobra larga e a borda irregular de uma folha arrancada. Aquele retalho trazia apenas uma palavra incompleta, talvez parte de uma conta. Nao colocou-o no cesto, sem tentar descobrir de que mesa viera.
 
-A folha de Hideo estava em outra casa, dentro de uma caixa de livros. O nome da menina não aparecia nela. Mesmo assim, naquela noite, alguém o ouvira ser dito sem hesitação.
+A anotação de Hideo ficou na gaveta de baixo, separada do livro de conferência. A saudação estava em outra casa, dentro de uma caixa de livros. O nome da menina não aparecia em nenhuma das duas folhas. Mesmo assim, naquela noite, alguém o ouvira ser dito sem hesitação.
 
 Nao fechou o livro de conferência. A linha continuou aberta.
-
