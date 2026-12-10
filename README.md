@@ -281,7 +281,7 @@ As duas peças ficam fora dos 19 capítulos do Volume I. A cronologia situa a au
 
 ## Caderno das Travessias — ciclo de 9 de dezembro de 2026
 
-*A rubrica de recebimento* e *Talão de ressalva — comunicação recebida, conferência não encerrada* avançam a experiência temporária de Nao em Otaru, em 26 de janeiro de 1922. A assinatura confirma apenas o recebimento da cópia; a conferência do peso permanece sem rubrica. Hideo mostra uma saudação escrita por sua própria mão, ainda não entregue e sem transcrição do nome da filha. As duas peças ocupam as posições 7 e 8 da sequência editorial do Caderno das Travessias. O Atlas aprofunda a ficha existente da zona portuária de Otaru; não foram criados cais, endereço, marcador ou coordenadas.
+*A rubrica de recebimento* e *Talão de ressalva — comunicação recebida, conferência não encerrada* avançam a experiência temporária de Nao em Otaru, em 26 de janeiro de 1922. A assinatura confirma apenas o recebimento da cópia; a conferência do peso permanece sem rubrica. Hideo mostra uma saudação escrita por sua própria mão, ainda não entregue e sem transcrição do nome da filha. As duas peças ampliam a sequência lateral do Caderno das Travessias; os metadados não lhes atribuem posição formal de série. O Atlas aprofunda a ficha existente da zona portuária de Otaru; não foram criados cais, endereço, marcador ou coordenadas.
 
 
 
