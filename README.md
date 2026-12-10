@@ -282,3 +282,13 @@ As duas peças ficam fora dos 19 capítulos do Volume I. A cronologia situa a au
 ## Caderno das Travessias — ciclo de 9 de dezembro de 2026
 
 *A rubrica de recebimento* e *Talão de ressalva — comunicação recebida, conferência não encerrada* avançam a experiência temporária de Nao em Otaru, em 26 de janeiro de 1922. A assinatura confirma apenas o recebimento da cópia; a conferência do peso permanece sem rubrica. Hideo mostra uma saudação escrita por sua própria mão, ainda não entregue e sem transcrição do nome da filha. As duas peças ocupam as posições 7 e 8 da sequência editorial do Caderno das Travessias. O Atlas aprofunda a ficha existente da zona portuária de Otaru; não foram criados cais, endereço, marcador ou coordenadas.
+
+
+
+## Caderno das Travessias — ciclo de 10 de dezembro de 2026
+
+- [O nome dito em voz alta](arquivo/fragmentos/o-nome-dito-em-voz-alta-1922-01-27.md) acompanha Nao em 27 de janeiro de 1922. Hideo conta que leu a saudação à filha e pronunciou o nome sem olhar para a folha; a menina fica com o papel, cujo espaço reservado ao nome continua vazio.
+- [Nota de guarda da saudação de Hideo](arquivo/fragmentos/nota-de-guarda-da-saudacao-de-hideo-1922-01-27.md) registra o relato de Hideo, sem transcrever a saudação ou o nome e sem alegar testemunho independente.
+- A ficha existente da zona portuária de Otaru foi aprofundada. A cena ocorre no escritório de carga não identificado; a residência de Hideo permanece sem endereço. A linha de conferência do peso e a situação profissional de Nao continuam pendentes.
+
+As duas peças ocupam as posições 9 e 10 da sequência editorial lateral de Caderno das Travessias; não acrescentam capítulos ao Volume I. Na cronologia, ambas pertencem a 27 de janeiro de 1922, depois de *A rubrica de recebimento*. A ordem editorial da série permanece separada da cronologia.
