@@ -291,4 +291,4 @@ As duas peças ficam fora dos 19 capítulos do Volume I. A cronologia situa a au
 - [Nota de guarda da saudação de Hideo](arquivo/fragmentos/nota-de-guarda-da-saudacao-de-hideo-1922-01-27.md) registra o relato de Hideo, sem transcrever a saudação ou o nome e sem alegar testemunho independente.
 - A ficha existente da zona portuária de Otaru foi aprofundada. A cena ocorre no escritório de carga não identificado; a residência de Hideo permanece sem endereço. A linha de conferência do peso e a situação profissional de Nao continuam pendentes.
 
-As duas peças ocupam as posições 9 e 10 da sequência editorial lateral de Caderno das Travessias; não acrescentam capítulos ao Volume I. Na cronologia, ambas pertencem a 27 de janeiro de 1922, depois de *A rubrica de recebimento*. A ordem editorial da série permanece separada da cronologia.
+As duas peças ampliam lateralmente o Caderno das Travessias, sem número de capítulo ou posição de série presumida; não acrescentam capítulos ao Volume I. Na cronologia, ambas pertencem a 27 de janeiro de 1922, depois de *A rubrica de recebimento*. A ordem editorial da série permanece separada da cronologia.
