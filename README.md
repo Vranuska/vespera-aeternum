@@ -303,7 +303,10 @@ As duas peças ampliam lateralmente o Caderno das Travessias, sem número de cap
 As peças permanecem em 1998, depois da devolução da chave por Zahra, mas sem dia ou mês conservados. A narrativa e o documento ampliam lateralmente *Intervalos de Lamu*; os metadados mantêm a sequência editorial declarada, sem acrescentar capítulos ao Volume I. A ficha do Atlas preserva a distinção entre a cidade histórica documentada e a sala de leitura ficcional.
 
 
-**Integração técnica de 11 de dezembro:** os snapshots offline de entradas, índice editorial e Atlas foram sincronizados com os arquivos canônicos; o Bestiário permanece idêntico. A validação automatizada foi reacionada após a sincronização dos quatro snapshots. Os testes de regressão também foram atualizados para refletir a sequência de Lamu e as duas peças de 10 de dezembro em Otaru. O resultado de build e publicação será registrado somente após a conclusão do workflow.
+**Integração técnica de 11 de dezembro:** os snapshots offline de entradas, índice editorial e Atlas foram sincronizados com os arquivos canônicos; o Bestiário permanece idêntico. A validação automatizada foi reacionada após a sincronização dos quatro snapshots. Os testes de regressão também foram atualizados para refletir a sequência de Lamu e as duas peças de 10 de dezembro em Otaru. O workflow GitHub Pages nº 177 concluiu com sucesso em 11/12/2026: snapshots validados, regressões aprovadas, build prerenderizado e deploy concluídos. A inspeção visual pública permanece separada e não foi confirmada por navegador nesta execução. A fonte de Pages ainda conserva o disparo automático de branch/Jekyll, aguardado pelo workflow antes do deploy do artefato React.
 
 
 **Robustez da publicação:** o workflow de Pages passou a buscar os snapshots canônicos pelo SHA imutável do commit que o disparou, em vez de `main`, evitando comparar fallbacks recentes com respostas antigas de cache da CDN.
+
+
+**Publicação confirmada — 11 de dezembro de 2026:** [workflow de deploy nº 177](https://github.com/Vranuska/vespera-aeternum/actions/runs/48775833572) concluiu com sucesso após os testes, build e deploy. A origem do Pages ainda aguarda a execução automática de branch/Jekyll; a migração da fonte para GitHub Actions continua como tarefa de arquitetura.
