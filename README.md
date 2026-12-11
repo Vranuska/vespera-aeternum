@@ -301,3 +301,6 @@ As duas peças ampliam lateralmente o Caderno das Travessias, sem número de cap
 - **Atlas:** atualização da ficha existente da Cidade Velha de Lamu; nenhum endereço, edifício, coordenada ou novo marcador foi criado.
 
 As peças permanecem em 1998, depois da devolução da chave por Zahra, mas sem dia ou mês conservados. A narrativa e o documento ampliam lateralmente *Intervalos de Lamu*; os metadados mantêm a sequência editorial declarada, sem acrescentar capítulos ao Volume I. A ficha do Atlas preserva a distinção entre a cidade histórica documentada e a sala de leitura ficcional.
+
+
+**Integração técnica de 11 de dezembro:** os snapshots offline de entradas, índice editorial e Atlas foram sincronizados com os arquivos canônicos; o Bestiário permanece idêntico. A validação automatizada foi reacionada após a sincronização dos quatro snapshots. O resultado de build e publicação será registrado somente após a conclusão do workflow.
