@@ -292,3 +292,12 @@ As duas peças ficam fora dos 19 capítulos do Volume I. A cronologia situa a au
 - A ficha existente da zona portuária de Otaru foi aprofundada. A cena ocorre no escritório de carga não identificado; a residência de Hideo permanece sem endereço. A linha de conferência do peso e a situação profissional de Nao continuam pendentes.
 
 As duas peças ampliam lateralmente o Caderno das Travessias, sem número de capítulo ou posição de série presumida; não acrescentam capítulos ao Volume I. Na cronologia, ambas pertencem a 27 de janeiro de 1922, depois de *A rubrica de recebimento*. A ordem editorial da série permanece separada da cronologia.
+
+
+## Ciclo editorial — 11 de dezembro de 2026: A costura que não apagou a primeira
+
+- [A costura que não apagou a primeira](arquivo/lamu/a-costura-que-nao-apagou-a-primeira.md) — Amina regressa à sala de leitura de Hawa; Zahra reforça dois pontos da capa de um volume sem apagar a costura anterior.
+- [Nota de reparo da capa de tecido](arquivo/lamu/nota-de-reparo-da-capa-de-tecido.md) — registro ficcional de Amina, que distingue a execução de Zahra da responsabilidade de Hawa pelo livro.
+- **Atlas:** atualização da ficha existente da Cidade Velha de Lamu; nenhum endereço, edifício, coordenada ou novo marcador foi criado.
+
+As peças permanecem em 1998, depois da devolução da chave por Zahra, mas sem dia ou mês conservados. A narrativa e o documento ampliam lateralmente *Intervalos de Lamu*; os metadados mantêm a sequência editorial declarada, sem acrescentar capítulos ao Volume I. A ficha do Atlas preserva a distinção entre a cidade histórica documentada e a sala de leitura ficcional.
