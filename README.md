@@ -310,3 +310,12 @@ As peças permanecem em 1998, depois da devolução da chave por Zahra, mas sem 
 
 
 **Publicação confirmada — 11 de dezembro de 2026:** [workflow de deploy nº 177](https://github.com/Vranuska/vespera-aeternum/actions/runs/48775833572) concluiu com sucesso após os testes, build e deploy. A origem do Pages ainda aguarda a execução automática de branch/Jekyll; a migração da fonte para GitHub Actions continua como tarefa de arquitetura.
+
+
+## Ciclo editorial — 13 de dezembro de 2026: O livro que saiu da prateleira
+
+- [O livro que saiu da prateleira](arquivo/lamu/o-livro-que-saiu-da-prateleira.md) — Amina acompanha o primeiro empréstimo do volume de capa azul-acinzentada depois do reparo feito por Zahra. A leitora não informa o nome; a devolução permanece em aberto.
+- [Registro de saída de um volume](arquivo/lamu/registro-de-saida-de-um-volume.md) — apontamento ficcional de Hawa, que documenta a saída sem presumir o destino ou a devolução.
+- **Atlas:** atualização da ficha existente da Cidade Velha de Lamu; nenhuma rua, residência, coordenada ou marcador novo foi criado.
+
+As peças pertencem a 1998, depois do reparo da capa, mas sem dia ou mês conservados. A sequência editorial de Intervalos de Lamu passa a oito posições; a cronologia registra apenas o ano. O Volume I permanece com 19 capítulos. A ausência de anotação de retorno não é tratada como prova de perda.
