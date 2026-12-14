@@ -319,3 +319,12 @@ As peças permanecem em 1998, depois da devolução da chave por Zahra, mas sem 
 - **Atlas:** atualização da ficha existente da Cidade Velha de Lamu; nenhuma rua, residência, coordenada ou marcador novo foi criado.
 
 As peças pertencem a 1998, depois do reparo da capa, mas sem dia ou mês conservados. A sequência editorial de Intervalos de Lamu passa a oito posições; a cronologia registra apenas o ano. O Volume I permanece com 19 capítulos. A ausência de anotação de retorno não é tratada como prova de perda.
+
+
+## Ciclo editorial — 14 de dezembro de 2026: O retorno sem testemunha
+
+- [O livro que regressou sem testemunha](arquivo/lamu/o-livro-que-regressou-sem-testemunha.md) — Hawa registra a devolução do volume que Amina não viu regressar; a leitora continua sem nome e não terminou a leitura.
+- [Aditamento de devolução do volume azul-acinzentado](arquivo/lamu/aditamento-de-devolucao-do-volume.md) — aditamento ao caderno de empréstimos, com proveniência e limites documentais explícitos.
+- **Atlas:** atualização da ficha existente da Cidade Velha de Lamu; nenhuma coordenada, rua ou endereço foi acrescentado.
+
+As peças pertencem a 1998, depois do empréstimo, sem dia ou mês conservados. A ordem editorial de Intervalos de Lamu passa a dez posições. A cronologia permanece apenas no ano; Amina não presencia nem recebe notícia documentada da devolução.
