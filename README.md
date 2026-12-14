@@ -327,4 +327,4 @@ As peças pertencem a 1998, depois do reparo da capa, mas sem dia ou mês conser
 - [Aditamento de devolução do volume azul-acinzentado](arquivo/lamu/aditamento-de-devolucao-do-volume.md) — aditamento ao caderno de empréstimos, com proveniência e limites documentais explícitos.
 - **Atlas:** atualização da ficha existente da Cidade Velha de Lamu; nenhuma coordenada, rua ou endereço foi acrescentado.
 
-As peças pertencem a 1998, depois do empréstimo, sem dia ou mês conservados. A ordem editorial de Intervalos de Lamu passa a dez posições. A cronologia permanece apenas no ano; Amina não presencia nem recebe notícia documentada da devolução.
+As peças pertencem a 1998, depois do empréstimo, sem dia ou mês conservados. A ordem editorial de Intervalos de Lamu passa a dez posições. A cronologia permanece apenas no ano; Amina não presencia nem recebe notícia documentada da devolução. Os snapshots offline do frontend e os testes de regressão foram atualizados para incluir as duas novas entradas e a ficha ampliada do Atlas.
