@@ -616,6 +616,22 @@
       "label": "29 de janeiro de 1922 · catálogo da folha informal de espera de Nao",
       "precision": "day",
       "after": "2026-12-20-nota-de-consulta-do-resultado"
+    },
+    {
+      "entry_id": "2026-12-21-o-nome-que-nao-estava-na-lista",
+      "title": "O nome que não estava na lista",
+      "time": "1922-01-30",
+      "label": "30 de janeiro de 1922 · Nao descobre que não consta da lista de aprovados; Kuroda oferece apenas quatro dias para concluir a cópia",
+      "precision": "day",
+      "after": "2026-12-20-a-data-que-nao-assinou"
+    },
+    {
+      "entry_id": "2026-12-21-aviso-de-encerramento-da-consulta",
+      "title": "Aviso de encerramento da consulta e extensão temporária",
+      "time": "1922-01-30",
+      "label": "30 de janeiro de 1922 · registro da divulgação do resultado e extensão temporária de copista; sem nota individual ou certidão oficial",
+      "precision": "day",
+      "after": "2026-12-21-o-nome-que-nao-estava-na-lista"
     }
   ],
   "unplaced_archive": [
