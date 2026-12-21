@@ -337,3 +337,13 @@ As peças pertencem a 1998, depois do empréstimo, sem dia ou mês conservados. 
 - [Catálogo de custódia breve: envelope e folha de Hideo](arquivo/fragmentos/catalogo-envelope-e-folha-de-hideo.md) — ficha de objeto que distingue fatos, inferências e lacunas.
 
 As três entradas ocupam as posições editoriais 6–8 do Caderno das Travessias. A cronologia situa narrativa e documento em 28 de janeiro de 1922, em Otaru; a ficha descreve o objeto sem evento cronológico autônomo. O Atlas aprofunda a ficha existente da zona portuária de Otaru, sem endereço, cais ou coordenadas inventadas. A filha de Hideo permanece sem nome; nova folha e entrega continuam em aberto.
+
+
+## Ciclo editorial — 21 de dezembro de 2026: O nome que não estava na lista
+
+- [O nome que não estava na lista](arquivo/fragmentos/o-nome-que-nao-estava-na-lista.md) — Nao consulta o resultado da prova em 30 de janeiro de 1922 e descobre que não consta da lista de aprovados. Kuroda oferece apenas quatro dias para concluir o serviço de copista; a carta a Sōta fica pronta, mas ainda não enviada.
+- [Aviso de encerramento da consulta e extensão temporária](arquivo/fragmentos/aviso-de-encerramento-da-consulta.md) — registro ficcional atribuído a Nao, que separa a divulgação do resultado da extensão temporária do trabalho e explicita o que não comprova.
+- [Lápis de ponta achatada de Nao](arquivo/fragmentos/lapis-de-ponta-achatada-de-nao.md) — ficha de catálogo de objeto de escrita, sem fabricante, propriedades extraordinárias ou destino presumidos.
+- **Atlas:** atualização da ficha existente da zona portuária de Otaru; não se acrescentam endereço, prédio, rota ou coordenadas.
+
+As três entradas ocupam as posições editoriais 12–14 do Caderno das Travessias. A narrativa e o documento situam-se em 30 de janeiro de 1922; a ficha descreve o lápis sem evento cronológico autônomo. A prova foi reprovada no relato ficcional, mas a nota individual, os critérios e a instituição permanecem desconhecidos. O trabalho de copista termina na sexta-feira; não se converte em contratação. A carta a Sōta ainda não foi enviada. O Volume I mantém seus 19 capítulos; cronologia e ordem editorial seguem separadas.
