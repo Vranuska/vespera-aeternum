@@ -99,3 +99,10 @@ Não transformar uma lacuna em fato. Não estabelecer fronteiras, hierarquias, l
 - [O peso da margem vermelha](../fragmentos/o-peso-da-margem-vermelha.md) acompanha a devolução da folha de Hideo e uma divergência de peso sem rubrica no livro de conferência do escritório onde Nao trabalha temporariamente.
 - [Nota de guarda da folha de Hideo](../fragmentos/nota-de-guarda-da-folha-de-hideo.md) registra a devolução do papel a Hideo. Não é documento civil nem prova de que a filha tenha visto ou reconhecido o nome.
 - **Limites:** a carga, a empresa, o edifício, a rua e o responsável pela correção não são identificados. A experiência de Nao continua temporária; a suspensão anterior e o resultado da prova permanecem sem resolução. O marcador aproximado de Otaru não muda.
+
+
+## Zona portuária de Otaru — atualização de 30 de janeiro de 1922
+
+- [O nome que não estava na lista](../fragmentos/o-nome-que-nao-estava-na-lista.md), [Aviso de encerramento da consulta e extensão temporária](../fragmentos/aviso-de-encerramento-da-consulta.md) e [Lápis de ponta achatada de Nao](../fragmentos/lapis-de-ponta-achatada-de-nao.md) avançam a experiência de Nao em Otaru. O resultado da prova é desfavorável; o trabalho temporário de copista recebe apenas uma extensão até sexta-feira.
+- O balcão administrativo e o escritório de carga continuam sem nome, endereço ou edifício identificados. Não se acrescentam cais, rota, coordenadas ou marcador novo.
+- **Limites:** o registro é ficcional e não reproduz lista ou certidão oficial. A extensão não comprova contratação permanente; a carta a Sōta permanece não enviada. A suspensão anterior no cais não é resolvida por este resultado.
