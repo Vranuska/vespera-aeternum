@@ -347,3 +347,8 @@ As três entradas ocupam as posições editoriais 6–8 do Caderno das Travessia
 - **Atlas:** atualização da ficha existente da zona portuária de Otaru; não se acrescentam endereço, prédio, rota ou coordenadas.
 
 As três entradas ocupam as posições editoriais 12–14 do Caderno das Travessias. A narrativa e o documento situam-se em 30 de janeiro de 1922; a ficha descreve o lápis sem evento cronológico autônomo. A prova foi reprovada no relato ficcional, mas a nota individual, os critérios e a instituição permanecem desconhecidos. O trabalho de copista termina na sexta-feira; não se converte em contratação. A carta a Sōta ainda não foi enviada. O Volume I mantém seus 19 capítulos; cronologia e ordem editorial seguem separadas.
+
+
+## Caderno das Travessias — atualização de 23 de dezembro de 2026
+
+O arquivo canônico contém 109 obras. *A caixa que não fechava* e *Nota de guarda da caixa de Nao* avançam a cronologia de Otaru para 1º de fevereiro de 1922, após o envio da carta a Sōta. A *Caixa de papéis de Nao Sakamoto* é uma ficha de catálogo, sem evento cronológico autônomo. O ciclo distingue o comprovante postal da cópia de carga e da folha de espera; entrega da carta, verificação do manifesto e nova decisão sobre a prova permanecem sem confirmação. A ficha existente da zona portuária de Otaru foi aprofundada sem novo marcador, endereço ou rota. O Volume I mantém seus 19 capítulos. A composição Reforged não foi alterada.
