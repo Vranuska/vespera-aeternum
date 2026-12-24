@@ -352,3 +352,10 @@ As três entradas ocupam as posições editoriais 12–14 do Caderno das Travess
 ## Caderno das Travessias — atualização de 23 de dezembro de 2026
 
 O arquivo canônico contém 109 obras. *A caixa que não fechava* e *Nota de guarda da caixa de Nao* avançam a cronologia de Otaru para 1º de fevereiro de 1922, após o envio da carta a Sōta. A *Caixa de papéis de Nao Sakamoto* é uma ficha de catálogo, sem evento cronológico autônomo. O ciclo distingue o comprovante postal da cópia de carga e da folha de espera; entrega da carta, verificação do manifesto e nova decisão sobre a prova permanecem sem confirmação. A ficha existente da zona portuária de Otaru foi aprofundada sem novo marcador, endereço ou rota. O Volume I mantém seus 19 capítulos. A composição Reforged não foi alterada.
+
+
+## Caderno das Travessias — 24 de dezembro de 2026
+
+- [A linha do livro de hóspedes](arquivo/fragmentos/a-linha-do-livro-de-hospedes.md) — Sōta renova a hospedagem em Hakodate e tenta tornar possível receber correspondência sem prometer permanência.
+- [Apontamento de renovação e custódia de correspondência](arquivo/fragmentos/apontamento-de-renovacao-e-custodia-de-correspondencia.md) — registro ficcional de pagamento e guarda temporária de cartas.
+- [Livro de hóspedes e margem de correspondência](arquivo/fragmentos/catalogo-livro-de-hospedes-e-margem-de-correspondencia.md) — catálogo do registro doméstico, com fatos, inferências e lacunas.
