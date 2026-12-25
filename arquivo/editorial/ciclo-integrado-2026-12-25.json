@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-25-carta-que-saiu-de-hakodate",
+  "title": "Ciclo de 25 de dezembro — A carta que saiu de Hakodate",
+  "date": "25 de dezembro de 2026 · memória ficcional de 3 de fevereiro de 1922",
+  "arc": "Caderno das Travessias",
+  "editorialOrder": [
+    "2026-12-25-carta-que-saiu-de-hakodate",
+    "2026-12-25-comprovante-postagem-sota-nao",
+    "2026-12-25-envelope-otaru-catalogo"
+  ],
+  "chronology": [
+    "1922-02-03"
+  ],
+  "related": [
+    "a-linha-do-livro-de-hospedes",
+    "apontamento-de-renovacao-e-custodia-de-correspondencia",
+    "catalogo-livro-de-hospedes-e-margem-de-correspondencia"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-25-carta-que-saiu-de-hakodate",
+      "type": "narrative",
+      "title": "A carta que saiu de Hakodate",
+      "path": "arquivo/fragmentos/a-carta-que-saiu-de-hakodate.md"
+    },
+    {
+      "id": "2026-12-25-comprovante-postagem-sota-nao",
+      "type": "archive",
+      "title": "Comprovante de postagem — carta de Sōta a Nao",
+      "path": "arquivo/fragmentos/comprovante-de-postagem-sota-nao.md"
+    },
+    {
+      "id": "2026-12-25-envelope-otaru-catalogo",
+      "type": "catalog",
+      "title": "Envelope de Otaru — carta postada em Hakodate",
+      "path": "arquivo/fragmentos/catalogo-envelope-de-otaru.md"
+    }
+  ],
+  "notes": "A cronologia ficcional dos acontecimentos é 3 de fevereiro de 1922. A data editorial de 25 de dezembro de 2026 não altera o tempo interno. A chegada da carta e a resposta de Nao permanecem em aberto."
+}
