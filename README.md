@@ -8,7 +8,7 @@
 
 ✦　☽　✦
 
-**[Abrir o Arquivo das Eras](https://vranuska.github.io/vespera-aeternum/arquivo-das-eras/)** · **[Entrar na constelação de memórias](https://vranuska.github.io/vespera-aeternum/#constelacao)** · **[Ler todos os diários](https://vranuska.github.io/vespera-aeternum/#diarios)**
+**[Abrir o Arquivo das Eras](https://vranuska.github.io/vespera-aeternum/arquivo-das-eras/)** · **[Entrar na constelação de memórias](https://vranuska.github.io/vespera-aeternum/#constelacao)** · **[Ler todos os diários](https://vranuska.github.io/vespera-aeternum/diarios/)**
 
 *Non omnis moriar.*
 
@@ -34,8 +34,8 @@ Este é um lugar para as histórias que sobrevivem — sobretudo aquelas que, à
 
 | Portal | O que encontrará |
 | :--- | :--- |
-| **[O diário de Vespera](https://vranuska.github.io/vespera-aeternum/#diarios)** | Fragmentos publicados, memórias e contos, reunidos na página principal. |
-| **[Quem é Vespera?](https://vranuska.github.io/vespera-aeternum/#biografia)** | A apresentação da narradora, ou aquilo que ela aceita revelar. |
+| **[O diário de Vespera](https://vranuska.github.io/vespera-aeternum/diarios/)** | Fragmentos publicados, memórias e contos, reunidos na página principal. |
+| **[Entrada do universo](https://vranuska.github.io/vespera-aeternum/)** | A página inicial, com o manuscrito em destaque e acesso aos arquivos. |
 | **[Arquivo de versões de *O demônio errado*](arquivo/o-demonio-errado/README.md)** | Edições preservadas individualmente, sem apagar a história de cada texto. |
 | **[A santa paciência do padre Tomás](arquivo/padre-tomas/a-santa-paciencia-do-padre-tomas-v1.md)** | Uma cerca caída, três galinhas desaparecidas e a virtude pouco praticada de reconhecer um erro. |
 | **[O retorno depois de onze meses](arquivo/padre-tomas/o-retorno-depois-de-onze-meses-v1.md)** | Um reencontro, uma guerra distante e uma tigela de sopa. |
@@ -77,8 +77,8 @@ Este é um lugar para as histórias que sobrevivem — sobretudo aquelas que, à
 - **[Dossiê de continuidade — Pasaje de la Calandria](editorial/dossie-pasaje-de-la-calandria.md)** — fatos, testemunhos e lacunas sobre a chave, a porta e o mapa.
 
 
-- **[Bestiário](https://vranuska.github.io/vespera-aeternum/#bestiario)** — dossiês completos de Eithne e Azrakhel, com imagem principal, galeria, cronologia, aptidões efetivamente testemunhadas e limites; outras presenças continuam como menções.
-- **[Atlas dos Domínios](https://vranuska.github.io/vespera-aeternum/#atlas)** — mapa navegável da Terra, dos Firmamentos, dos Domínios Infernais e do Entre. A natureza da Umbra e do Sonhar já está registrada; sua geografia interna permanece em aberto, sem preenchimento por suposição.
+- **[Bestiário](https://vranuska.github.io/vespera-aeternum/bestiario/)** — dossiês completos de Eithne e Azrakhel, com imagem principal, galeria, cronologia, aptidões efetivamente testemunhadas e limites; outras presenças continuam como menções.
+- **[Atlas dos Domínios](https://vranuska.github.io/vespera-aeternum/atlas/)** — mapa navegável da Terra, dos Firmamentos, dos Domínios Infernais e do Entre. A natureza da Umbra e do Sonhar já está registrada; sua geografia interna permanece em aberto, sem preenchimento por suposição.
 - **[Caderno editorial do Atlas](arquivo/atlas/README.md)** — critérios de cartografia e estado dos registros.
 - **[Caderno de personagens — Os que procuram a Dama do Entre](editorial/pretendentes-da-dama-do-entre.md)** — propostas de cortejo, rivalidade e continuidade para os novos personagens.
 
@@ -122,21 +122,15 @@ As versões de uma mesma obra são mantidas separadas no arquivo. O diário apre
 
 ## Fonte canônica e publicação
 
-### Estado da publicação
+**Endereço público único:** [Vespera Aeternum — GitHub Pages](https://vranuska.github.io/vespera-aeternum/).
 
-Em 23/11/2026, o commit canônico `a9ddd8e1f7e6f0a0593f7b46c2861deabf72706e` foi validado e publicado pelo workflow React [45165808021](https://github.com/Vranuska/vespera-aeternum/actions/runs/45165808021), concluído às 11:31:17 UTC. O job confirmou a igualdade dos snapshots offline com `entries.json`, `editorial/indice-romance-mosaico.json`, `atlas.json` e `bestiario.json`; validou **57 obras, 19 capítulos, 24 itens cronológicos e 33 sem posição cronológica**, além de **2 dossiês canônicos, 3 menções e 12 lugares**. Os **57 testes em oito arquivos passaram** e **93 páginas foram pré-renderizadas**. Todos os passos de build, preparação do artefato e deploy React terminaram com sucesso.
+Este repositório é a fonte canônica de todos os manuscritos, documentos ficcionais, versões preservadas, índices editoriais, fichas do Bestiário e registros do Atlas. Os textos integrais são mantidos aqui como arquivos-fonte e apresentados para leitura no portal público; não há uma segunda edição literária independente em outro domínio.
 
-A execução automática Pages/Jekyll [45165808393](https://github.com/Vranuska/vespera-aeternum/actions/runs/45165808393), acionada pelo mesmo SHA, também terminou com sucesso às 11:31:06 UTC. O workflow React aguardou essa execução e publicou o artefato às 11:31:17 UTC, depois dela. Portanto, o último artefato de deploy confirmado é o React. A presença da execução dinâmica com **Build with Jekyll** confirma que a origem do Pages ainda está configurada como branch; a mudança para **Settings → Pages → Source → GitHub Actions** continua pendente. A espera pela execução dinâmica é apenas uma proteção contra a publicação concorrente, não uma alteração dessa configuração.
+A aplicação do portal é a camada de leitura e navegação: consulta os arquivos canônicos deste repositório e utiliza snapshots locais apenas como contingência quando a leitura remota falha. A publicação pública é feita no endereço GitHub Pages indicado acima. Alterações literárias começam neste repositório; alterações de interface devem preservar os textos, IDs, metadados e vínculos canônicos.
 
-O deploy do artefato está confirmado, mas a resposta HTTP e a aparência da página pública não puderam ser inspecionadas independentemente nesta revisão. Não se afirma, portanto, que o conteúdo servido foi visualmente conferido.
+O portal inclui páginas próprias para o [Arquivo das Eras](https://vranuska.github.io/vespera-aeternum/arquivo-das-eras/), [Diários](https://vranuska.github.io/vespera-aeternum/diarios/), [Bibliotheca](https://vranuska.github.io/vespera-aeternum/biblioteca/), [Bestiário](https://vranuska.github.io/vespera-aeternum/bestiario/) e [Atlas dos Domínios](https://vranuska.github.io/vespera-aeternum/atlas/). A navegação deve permanecer dentro do domínio público único, sem encaminhar leitores para uma cópia do portal em outro serviço.
 
-O projeto Lovable **Vespera Aeternum Blog** (ID `67d4aa78-e2dc-46a4-bf90-f7e8039f51c3`) informa o commit interno `82cacb5c3e0f3b93d7b0caa8c455d7b506b6fa3a`, com última edição em 18/11/2026. Esse SHA não existe na branch `main` de `Vranuska/vespera-aeternum-blog`, cujo commit confirmado é `076d6497daafd65c4c85a92f848011ba001450de`. A leitura do código no ref Lovable ainda mostra o antigo hero fotográfico em tela cheia; a branch GitHub já contém a composição aprovada com cabeçalho, monograma, índice lateral e manuscrito em destaque. A tentativa de inspeção de sincronização pelo agente Lovable foi bloqueada porque o workspace está sem créditos. Nenhuma alteração foi feita no projeto Lovable nem no preview; a sincronização e a inspeção visual do preview continuam pendentes.
-
-Configuração do repositório: [Settings → Pages](https://github.com/Vranuska/vespera-aeternum/settings/pages).
-
-Este repositório é a fonte canônica dos manuscritos e dos índices literários. A aplicação Lovable publicada é mantida em [Vranuska/vespera-aeternum-blog](https://github.com/Vranuska/vespera-aeternum-blog); ela lê entries.json e editorial/indice-romance-mosaico.json deste repositório, mantendo cópias locais apenas como fallback offline.
-
-O workflow .github/workflows/deploy-lovable-site.yml compila essa aplicação e publica o artefato no endereço GitHub Pages indicado no início deste README. Assim, alterações literárias entram primeiro aqui; mudanças de interface e navegação pertencem ao repositório Lovable. O index.html deste repositório permanece preservado, mas não deve ser confundido com o build atual do portal.
+A existência de um commit, de um artefato ou de uma execução de workflow não basta, isoladamente, para afirmar que a página pública está correta. Build, testes, deploy e inspeção independente do endereço publicado são verificações distintas e devem ser relatadas separadamente.
 
 ## O que existe neste repositório
 
