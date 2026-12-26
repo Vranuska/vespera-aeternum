@@ -353,3 +353,18 @@ O arquivo canônico contém 109 obras. *A caixa que não fechava* e *Nota de gua
 - [A linha do livro de hóspedes](arquivo/fragmentos/a-linha-do-livro-de-hospedes.md) — Sōta renova a hospedagem em Hakodate e tenta tornar possível receber correspondência sem prometer permanência.
 - [Apontamento de renovação e custódia de correspondência](arquivo/fragmentos/apontamento-de-renovacao-e-custodia-de-correspondencia.md) — registro ficcional de pagamento e guarda temporária de cartas.
 - [Livro de hóspedes e margem de correspondência](arquivo/fragmentos/catalogo-livro-de-hospedes-e-margem-de-correspondencia.md) — catálogo do registro doméstico, com fatos, inferências e lacunas.
+
+
+## Caderno das Travessias — ciclos de 25 e 26 de dezembro de 2026
+
+- [A carta que saiu de Hakodate](arquivo/fragmentos/a-carta-que-saiu-de-hakodate.md) — Sōta copia o endereço de Nao e entrega a carta ao correio em 3 de fevereiro de 1922. A postagem não comprova a chegada.
+- [Comprovante de postagem — carta de Sōta a Nao](arquivo/fragmentos/comprovante-de-postagem-sota-nao.md) — registro ficcional com limites de prova explicitados.
+- [Envelope de Otaru — carta postada em Hakodate](arquivo/fragmentos/catalogo-envelope-de-otaru.md) — ficha de objeto em trânsito, sem rota postal inventada.
+- [A bota fora do caminho](arquivo/fragmentos/a-bota-fora-do-caminho.md) — em 4 de fevereiro, Nao e a mãe mudam de lugar a bota atribuída a Sōta, sem saber da nova postagem.
+- [Nota doméstica sobre a mudança da bota](arquivo/fragmentos/nota-domestica-mudanca-da-bota.md) — apontamento doméstico, não documento oficial.
+- [Bota deixada junto à entrada](arquivo/fragmentos/catalogo-bota-de-sota.md) — catálogo que distingue a bota de Sōta daquela conservada após o desaparecimento do pai.
+- [Ciclo integrado de 26 de dezembro](arquivo/editorial/ciclo-integrado-2026-12-26.json) — ordem editorial, cronologia e vínculos do ciclo.
+
+## Política editorial de versões
+
+O índice público apresenta somente a versão atual de cada obra. Ao final do texto, uma seção discreta **Histórico de versões** conduz às páginas completas das edições anteriores, preservadas sem cortes e identificadas como versões anteriores. Cada página antiga oferece caminho para a versão atual. Quando combinar com a obra, Véspera pode acrescentar uma nota marginal em que admite lembrar um detalhe de outro modo e escolhe a versão mais coerente com os registros. Essa lembrança é subjetiva, não prova; não deve ser forçada nem usada para apagar versões ou alterar o cânone sem evidência.
