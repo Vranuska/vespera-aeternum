@@ -368,3 +368,6 @@ O arquivo canônico contém 109 obras. *A caixa que não fechava* e *Nota de gua
 ## Política editorial de versões
 
 O índice público apresenta somente a versão atual de cada obra. Ao final do texto, uma seção discreta **Histórico de versões** conduz às páginas completas das edições anteriores, preservadas sem cortes e identificadas como versões anteriores. Cada página antiga oferece caminho para a versão atual. Quando combinar com a obra, Véspera pode acrescentar uma nota marginal em que admite lembrar um detalhe de outro modo e escolhe a versão mais coerente com os registros. Essa lembrança é subjetiva, não prova; não deve ser forçada nem usada para apagar versões ou alterar o cânone sem evidência.
+
+
+A cópia de segurança do leitor e os testes de regressão foram sincronizados com as 118 obras e os 48 registros sem posição cronológica; o Volume I permanece com 19 capítulos. A compilação pública depende da conclusão do workflow do GitHub Pages.
