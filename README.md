@@ -373,3 +373,5 @@ O índice público apresenta somente a versão atual de cada obra. Ao final do t
 A cópia de segurança do leitor e os testes de regressão foram sincronizados com as 118 obras e os 48 registros sem posição cronológica; o Volume I permanece com 19 capítulos. A compilação pública depende da conclusão do workflow do GitHub Pages.
 
 A regressão cartográfica de Otaru também foi atualizada para contemplar os documentos e narrativas já vinculados à zona portuária, sem associar a ela a residência não identificada de Nao.
+
+A implementação visual do histórico de versões e das notas marginais opcionais de Véspera permanece pendente no leitor; o requisito está documentado e não foi confundido com uma funcionalidade já publicada.
