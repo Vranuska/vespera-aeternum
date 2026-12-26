@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-26-a-bota-fora-do-caminho",
+  "title": "Ciclo de 26 de dezembro — A bota fora do caminho",
+  "date": "26 de dezembro de 2026 · memória ficcional de 4 de fevereiro de 1922",
+  "arc": "Caderno das Travessias",
+  "editorialOrder": [
+    "2026-12-26-a-bota-fora-do-caminho",
+    "2026-12-26-nota-domestica-mudanca-da-bota",
+    "2026-12-26-catalogo-bota-de-sota"
+  ],
+  "chronology": [
+    "1922-02-04"
+  ],
+  "related": [
+    "2026-12-25-carta-que-saiu-de-hakodate",
+    "2026-12-25-comprovante-postagem-sota-nao",
+    "2026-12-25-envelope-otaru-catalogo",
+    "2026-12-23-a-caixa-que-nao-fechava",
+    "2026-12-24-a-linha-do-livro-de-hospedes"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-26-a-bota-fora-do-caminho",
+      "type": "narrative",
+      "title": "A bota fora do caminho",
+      "path": "arquivo/fragmentos/a-bota-fora-do-caminho.md"
+    },
+    {
+      "id": "2026-12-26-nota-domestica-mudanca-da-bota",
+      "type": "archive",
+      "title": "Nota doméstica sobre a mudança da bota",
+      "path": "arquivo/fragmentos/nota-domestica-mudanca-da-bota.md"
+    },
+    {
+      "id": "2026-12-26-catalogo-bota-de-sota",
+      "type": "catalog",
+      "title": "Bota deixada junto à entrada",
+      "path": "arquivo/fragmentos/catalogo-bota-de-sota.md"
+    }
+  ],
+  "notes": "A leitura editorial desloca o foco de Sōta, que postou uma carta em Hakodate em 3 de fevereiro, para Nao e a mãe em Otaru no dia seguinte. Nao ainda não sabe da postagem; a chegada da carta permanece desconhecida. A bota descrita é a atribuída a Sōta e não se confunde com a bota conservada pela mãe após o desaparecimento do pai."
+}
