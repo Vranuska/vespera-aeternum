@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-30-a-pagina-que-nao-foi-marcada",
+  "title": "Ciclo de 30 de dezembro — A página que não foi marcada",
+  "date": "30 de dezembro de 2026 · memória ficcional de 1998, Cidade Velha de Lamu; dia e mês não conservados",
+  "arc": "Intervalos de Lamu",
+  "editorialOrder": [
+    "2026-12-30-a-pagina-que-nao-foi-marcada",
+    "2026-12-30-nota-de-observacao-da-pagina-dobrada",
+    "2026-12-30-catalogo-marca-de-papel-entre-paginas"
+  ],
+  "chronology": [],
+  "related": [
+    "2026-12-14-o-livro-que-regressou-sem-testemunha",
+    "2026-12-17-a-capa-nao-e-o-livro",
+    "2026-12-17-caderno-de-emprestimos-de-hawa",
+    "2026-12-25-carta-que-saiu-de-hakodate",
+    "2026-12-26-a-bota-fora-do-caminho",
+    "2026-12-29-a-folha-que-nao-saiu"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-30-a-pagina-que-nao-foi-marcada",
+      "type": "narrative",
+      "title": "A página que não foi marcada",
+      "path": "arquivo/fragmentos/a-pagina-que-nao-foi-marcada.md"
+    },
+    {
+      "id": "2026-12-30-nota-de-observacao-da-pagina-dobrada",
+      "type": "archive",
+      "title": "Nota de observação da tira encontrada no volume azul-acinzentado",
+      "path": "arquivo/fragmentos/nota-de-observacao-da-tira.md"
+    },
+    {
+      "id": "2026-12-30-catalogo-marca-de-papel-entre-paginas",
+      "type": "catalog",
+      "title": "Marca de papel entre páginas",
+      "path": "arquivo/fragmentos/catalogo-marca-de-papel-entre-paginas.md"
+    }
+  ],
+  "notes": "A narrativa retoma a devolução do volume azul-acinzentado e a consulta exterior feita na oficina, sem repetir o empréstimo nem inventar a identidade da leitora. A tira dobrada é encontrada depois da devolução; sua autoria, intenção, página e função permanecem desconhecidas. O registro e a ficha distinguem objeto observado de hipóteses. A data de universo é somente 1998, posterior à consulta; não se inventa dia ou mês. A ordem editorial fica separada da cronologia. A ficha existente da Cidade Velha de Lamu foi aprofundada sem novo marcador, endereço ou coordenadas."
+}
