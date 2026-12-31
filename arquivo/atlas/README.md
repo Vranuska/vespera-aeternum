@@ -106,3 +106,10 @@ Não transformar uma lacuna em fato. Não estabelecer fronteiras, hierarquias, l
 - [O nome que não estava na lista](../fragmentos/o-nome-que-nao-estava-na-lista.md), [Aviso de encerramento da consulta e extensão temporária](../fragmentos/aviso-de-encerramento-da-consulta.md) e [Lápis de ponta achatada de Nao](../fragmentos/lapis-de-ponta-achatada-de-nao.md) avançam a experiência de Nao em Otaru. O resultado da prova é desfavorável; o trabalho temporário de copista recebe apenas uma extensão até sexta-feira.
 - O balcão administrativo e o escritório de carga continuam sem nome, endereço ou edifício identificados. Não se acrescentam cais, rota, coordenadas ou marcador novo.
 - **Limites:** o registro é ficcional e não reproduz lista ou certidão oficial. A extensão não comprova contratação permanente; a carta a Sōta permanece não enviada. A suspensão anterior no cais não é resolvida por este resultado.
+
+
+## Braga — atualização de 12 de janeiro de 1899
+
+- [A palavra que Marta escolheu](../braga/a-palavra-que-marta-escolheu.md), [Caderno de lições de Cecília Lobo — segunda visita de Marta](../braga/caderno-de-licoes-segunda-visita-marta.md) e [Folha de exercício «Eu espero»](../braga/catalogo-folha-eu-espero.md) avançam o arco de Cecília em Braga. Marta retorna para uma segunda lição e escolhe a palavra «espera»; a frase «Eu espero» não identifica por quem.
+- A residência permanece sem rua, número ou coordenadas. A aula é ficcional e não estabelece escola formal, matrícula, pagamento ou frequência regular.
+- **Limites:** a folha foi levada por Marta e sua guarda posterior é desconhecida. A primeira frase «Amanhã volto» continua sem autoria ou cumprimento confirmado.
