@@ -375,3 +375,11 @@ A cópia de segurança do leitor e os testes de regressão foram sincronizados c
 A regressão cartográfica de Otaru também foi atualizada para contemplar os documentos e narrativas já vinculados à zona portuária, sem associar a ela a residência não identificada de Nao.
 
 A implementação visual do histórico de versões e das notas marginais opcionais de Véspera permanece pendente no leitor; o requisito está documentado e não foi confundido com uma funcionalidade já publicada.
+
+
+## Fragmentos da Casa — ciclo de 31 de dezembro de 2026
+
+- [A palavra que Marta escolheu](arquivo/braga/a-palavra-que-marta-escolheu.md) — Marta retorna a Cecília em Braga, em 12 de janeiro de 1899, para uma segunda lição. Escolhe «espera» e escreve «Eu espero», sem identificar por quem.
+- [Caderno de lições de Cecília Lobo — segunda visita de Marta](arquivo/braga/caderno-de-licoes-segunda-visita-marta.md) — anotação ficcional que confirma a segunda lição, sem matrícula ou frequência regular.
+- [Folha de exercício «Eu espero»](arquivo/braga/catalogo-folha-eu-espero.md) — ficha da folha levada por Marta; custódia posterior desconhecida.
+- O Atlas aprofunda a ficha de Braga sem endereço. A frase «Amanhã volto» continua sem autoria ou cumprimento confirmado; a espera de Marta permanece sem objeto declarado.
