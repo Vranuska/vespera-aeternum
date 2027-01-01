@@ -383,3 +383,11 @@ A implementação visual do histórico de versões e das notas marginais opciona
 - [Caderno de lições de Cecília Lobo — segunda visita de Marta](arquivo/braga/caderno-de-licoes-segunda-visita-marta.md) — anotação ficcional que confirma a segunda lição, sem matrícula ou frequência regular.
 - [Folha de exercício «Eu espero»](arquivo/braga/catalogo-folha-eu-espero.md) — ficha da folha levada por Marta; custódia posterior desconhecida.
 - O Atlas aprofunda a ficha de Braga sem endereço. A frase «Amanhã volto» continua sem autoria ou cumprimento confirmado; a espera de Marta permanece sem objeto declarado.
+
+
+## Caderno das Travessias — 1º de janeiro de 2027
+
+- [A fotografia que eu lembrava ao contrário](arquivo/fragmentos/a-fotografia-que-eu-lembrava-ao-contrario.md) — Vespera retorna à fotografia do Quarto sem janelas e registra duas lembranças sobre sua posição, sem resolver a promessa.
+- [Errata da memória do Quarto sem janelas](arquivo/fragmentos/errata-da-memoria-do-quarto.md) — nota marginal que preserva o relato original e explica por que uma lembrança posterior não o substitui.
+- [Fotografia do Quarto sem janelas](arquivo/fragmentos/catalogo-fotografia-do-quarto-sem-janelas.md) — ficha de catálogo com proveniência, data e custódia mantidas em aberto.
+- [Registro do ciclo integrado](arquivo/editorial/ciclo-integrado-2027-01-01.json) — ordem editorial, ausência de data cronológica interna e vínculos entre as três peças.
