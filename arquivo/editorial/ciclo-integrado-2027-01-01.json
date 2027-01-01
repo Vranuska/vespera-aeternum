@@ -1,0 +1,37 @@
+{
+  "id": "2027-01-01-a-fotografia-que-eu-lembrava-ao-contrario",
+  "title": "Ciclo de 1º de janeiro — A fotografia que eu lembrava ao contrário",
+  "date": "1º de janeiro de 2027 · Quarto sem janelas · memória sem data interna conservada",
+  "arc": "Quarto sem janelas / Memórias de Vespera",
+  "editorialOrder": [
+    "2027-01-01-a-fotografia-que-eu-lembrava-ao-contrario",
+    "2027-01-01-errata-da-memoria-do-quarto",
+    "2027-01-01-catalogo-fotografia-do-quarto-sem-janelas"
+  ],
+  "chronology": [],
+  "related": [
+    "recuperado-o-espelho-pediu-desculpas",
+    "2026-10-14-2359"
+  ],
+  "entries": [
+    {
+      "id": "2027-01-01-a-fotografia-que-eu-lembrava-ao-contrario",
+      "type": "narrative",
+      "title": "A fotografia que eu lembrava ao contrário",
+      "path": "arquivo/fragmentos/a-fotografia-que-eu-lembrava-ao-contrario.md"
+    },
+    {
+      "id": "2027-01-01-errata-da-memoria-do-quarto",
+      "type": "archive",
+      "title": "Errata da memória do Quarto sem janelas",
+      "path": "arquivo/fragmentos/errata-da-memoria-do-quarto.md"
+    },
+    {
+      "id": "2027-01-01-catalogo-fotografia-do-quarto-sem-janelas",
+      "type": "catalog",
+      "title": "Fotografia do Quarto sem janelas",
+      "path": "arquivo/fragmentos/catalogo-fotografia-do-quarto-sem-janelas.md"
+    }
+  ],
+  "notes": "A narrativa retoma a fotografia descrita em «O espelho pediu desculpas» sem atribuir data interna, autoria, origem ou natureza sobrenatural à imagem. Vespera registra duas lembranças divergentes sobre a orientação da fotografia; conserva como versão de leitura mais coerente a posição descrita no manuscrito anterior, sem apagar a lembrança alternativa. A errata explicita a diferença entre texto preservado, memória posterior e inferência. A ficha cataloga apenas o objeto mencionado e mantém proveniência, data, dimensões e custódia em aberto. Não há evento cronológico interno independente; a ordem editorial é narrativa, errata e catálogo."
+}
