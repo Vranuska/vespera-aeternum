@@ -394,3 +394,9 @@ A implementação visual do histórico de versões e das notas marginais opciona
 - [Errata da memória do Quarto sem janelas](arquivo/fragmentos/errata-da-memoria-do-quarto.md) — nota marginal que preserva o relato original e explica por que uma lembrança posterior não o substitui.
 - [Fotografia do Quarto sem janelas](arquivo/fragmentos/catalogo-fotografia-do-quarto-sem-janelas.md) — ficha de catálogo com proveniência, data e custódia mantidas em aberto.
 - [Registro do ciclo integrado](arquivo/editorial/ciclo-integrado-2027-01-01.json) — ordem editorial, ausência de data cronológica interna e vínculos entre as três peças.
+
+
+## Vozes de Barracas — atualização de 2 de janeiro de 2027
+
+O arquivo canônico contém 136 obras: 80 registros cronológicos e 56 sem posição cronológica. *A cadeira que não foi ocupada*, o *Bilhete de recusa ao almoço de 5 de outubro* e a ficha *Papel dobrado sem assinatura* ocupam as posições editoriais 6–8 de Vozes de Barracas, depois de *O envelope que não tocou a fotografia*. A recusa da antiga colega é preservada sem nome ou motivo presumido; Elena respeita o pedido de não procurar explicações. O Volume I permanece com 19 capítulos. Os fallbacks de obras e índice foram sincronizados; o Atlas e o Bestiário não precisaram de alterações.
+
