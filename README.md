@@ -60,6 +60,9 @@ Este é um lugar para as histórias que sobrevivem — sobretudo aquelas que, à
 - **[A maré não assina recibos — versão v2](arquivo/fragmentos/versoes/a-mare-nao-assina-recibos-v2.md)** — segunda versão integral, reescrita a partir das três críticas; a v1 permanece preservada.
 - **[A maré não assina recibos — versão v3](arquivo/fragmentos/versoes/a-mare-nao-assina-recibos-v3.md)** — revisão anterior, preservada para comparação.
 - **[A maré não assina recibos — versão v4](arquivo/fragmentos/versoes/a-mare-nao-assina-recibos-v4.md)** — revisão de acabamento, preservada integralmente.
+- **[A cadeira que não foi ocupada](arquivo/pasaje-de-la-calandria/a-cadeira-que-nao-foi-ocupada.md)** — Elena recebe a recusa de uma antiga colega e decide não exigir explicação.
+- **[Bilhete de recusa ao almoço de 5 de outubro](arquivo/pasaje-de-la-calandria/bilhete-de-recusa-ao-almoco.md)** — transcrição com proveniência e limites documentais.
+- **[Papel dobrado sem assinatura](arquivo/pasaje-de-la-calandria/catalogo-papel-dobrado-sem-assinatura.md)** — ficha do objeto preservado por Elena.
 - **[Outros fragmentos](arquivo/fragmentos/)** — Cartas, memórias e pequenas inconveniências de uma vida sem fim.
 
 - **[O lugar onde a água ferve](arquivo/ciclo-das-inacabadas/o-lugar-onde-a-agua-ferve-v1.md)** — Leonor Ferreira, um fogão sem porta e uma carta que convida o irmão a regressar.
