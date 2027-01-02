@@ -166,3 +166,32 @@ Uma reportagem contemporânea da agência IPS, publicada em abril de 1997, descr
 
 A fotografia amplia a vida social e profissional de Elena, mas não documenta o Pasaje, a chave, a estrela da planta de 1948 ou a porta do fundo. O café não recebe nome nem endereço. O encontro não é uma nova visita de Micaela e não altera o testemunho cartográfico de setembro.
 
+
+
+---
+
+## Continuidade lateral — Elena e Nélida, 7 de outubro de 1997
+
+### Fontes canônicas
+
+- [A cadeira que não foi ocupada](../arquivo/pasaje-de-la-calandria/a-cadeira-que-nao-foi-ocupada.md) — Elena recebe um bilhete de uma antiga colega que havia respondido «talvez» ao convite de almoço.
+- [Bilhete de recusa ao almoço de 5 de outubro](../arquivo/pasaje-de-la-calandria/bilhete-de-recusa-ao-almoco.md) — transcrição atribuída a Elena.
+- [Papel dobrado sem assinatura](../arquivo/pasaje-de-la-calandria/catalogo-papel-dobrado-sem-assinatura.md) — ficha do objeto preservado por Elena.
+
+### Fatos acrescentados
+
+- Em 7 de outubro, Nélida entrega a Elena um bilhete atribuído à antiga colega que havia respondido «talvez» ao convite de 5 de outubro.
+- A remetente agradece por ter sido lembrada, recusa novos encontros organizados em seu nome e pede que não lhe escrevam para perguntar o motivo.
+- A remetente não é identificada no bilhete nem no registro.
+- Elena guarda o papel sem escrever no original; a anotação de proveniência fica numa capa separada.
+
+### O que permanece em aberto
+
+- Identidade, trajetória e motivo da recusa.
+- Data e circunstâncias em que o bilhete foi escrito.
+- Se a remetente voltará a procurar Elena ou Nélida.
+- Se o bilhete permanecerá sob custódia de Elena.
+
+### Limites de interpretação
+
+A recusa não comprova conflito, hostilidade, doença ou mudança de cidade. A decisão de não responder respeita o pedido registrado; não deve ser convertida em promessa de reconciliação nem em mistério sobre a identidade da remetente. O bilhete não se relaciona à porta do Pasaje, à chave, à estrela da planta de 1948 ou à fotografia do turno.
